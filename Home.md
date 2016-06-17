@@ -58,7 +58,7 @@ arrow-body-style: [ "level", "pattern", { "option": val } ]
 * **option**, for use with `"as-needed"` pattern:
   * [`"allowLiteralForm"`](#allowliteralform) - if **`true`** _(default)_, allow *literal form*; if `false` object literals must use *block form*
 
-> As of ESLint v3.0.0, the `"requireReturnForObjectLiteral"` option is deprecated, use the `"allowLiteralForm"` option instead:
+> (example of param change) As of ESLint v3.0.0, the `"requireReturnForObjectLiteral"` option is deprecated, use the `"allowLiteralForm"` option instead:
 > * `"requireReturnForObjectLiteral": true` ⟶ `"allowLiteralForm": false`
 > * `"requireReturnForObjectLiteral": false` ⟶ `"allowLiteralForm": true`
 
