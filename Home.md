@@ -2,7 +2,7 @@
 
 > ### Brace pattern for arrow function bodies.
 > :bookmark: `function`, `brace`, `brevity`, `consistency`, `etc...`  
-> ☍ [Dependencies](#dependencies) | [Options](#options) | [Recommendations](#recommendations) | [Examples](#examples)
+> :link: [Dependencies](#dependencies) | [Options](#options) | [Recommendations](#recommendations) | [Examples](#examples)
 
 ## Overview
 
