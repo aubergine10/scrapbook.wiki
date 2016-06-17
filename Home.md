@@ -1,8 +1,8 @@
 # `arrow-body-style` (rule)
 
 > ### Brace pattern for arrow function bodies.
-> Tags: `function`, `brace`, `brevity`, `consistency`, `etc...`  
-> Jump: [Dependencies](#dependencies) | [Options](#options) | [Recommendations](#recommendations) | [Examples](#examples)
+> :bookmark: `function`, `brace`, `brevity`, `consistency`, `etc...`  
+> ☍ [Dependencies](#dependencies) | [Options](#options) | [Recommendations](#recommendations) | [Examples](#examples)
 
 ## Overview
 
