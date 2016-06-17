@@ -64,7 +64,7 @@ arrow-body-style: [ "level", "pattern", { "option": val } ]
 
 #### Usage
 
-Inline commenting, either inline or block. No "quotes" around the rule name:
+Inline commenting, either line or block. No "quotes" around the rule name:
 
 ```javascript
 // eslint arrow-body-style: [ "off", "as-needed", { "allowLiteralForm": true } ]
