@@ -144,7 +144,7 @@ Can _literal_ form be used?
 
 Option values:
 
-* `true` _(default)_ - allow _literal_ form. see [`"as-needed"`](#as-needed) section above.
+* `true` _(default)_ - allow _literal_ form, see [`"as-needed"`](#as-needed) section above.
 * `false` - deny _literal_ form, see patterns below...
 
 **Invalid** patterns for `"allowLiteralForm": false`:
