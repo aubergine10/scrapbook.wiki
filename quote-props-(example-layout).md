@@ -23,8 +23,8 @@ There are four main behaviours ([always](#always), [as-needed](#as-needed), [con
 * **behavior:**
   * [**`"always"`**](#always) _(default)_ - quotes always required
   * [`"as-needed"`](#as-needed) - ensure necessary quotes, prevent useless quotes
-  * [`"consistent"`](#consistent) - quoting must be consistent on an object; if quotes are used for one key on an object, all keys for that object need to be quoted
-  * [`"consistent-as-needed"`](#consistent-as-needed) - if none of the property keys on an object require quoting, prevent quoting; however, if any key does require qouting then all keys for that object must be quoted.
+  * [`"consistent"`](#consistent) - consistent quoting per object; if quotes are used for one key they must be used on all keys for that object
+  * [`"consistent-as-needed"`](#consistent-as-needed) - prevent useless quoting if no keys for an object need quotes, otherwise same as `"consistent"`
 * **modifier:** - _applicable to `"as-needed"` and `"consistent-as-needed"` behaviors_
   * [`"keywords"`](#keywords) - if **`false`** _(default)_, keys named with reserved words (eg. `{new: 'bar'}`) don't require quotes. If `true`, keys named with reserved words must be quoted (eg. `{"new": 'bar'}`).
   * [`"numbers"`](#numbers) - if **`false`** _(default)_, numeric property keys will be ignored. If `true`, numeric property keys must be quoted.
