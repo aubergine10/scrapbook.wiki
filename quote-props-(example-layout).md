@@ -4,7 +4,7 @@
 
 ## Overview
 
-Enforce a quoting policy for property keys within object literal definitions. Both 'single' and "double" quotes can be used interchangeably.
+Enforce a quoting policy for property keys within object literal definitions. Both 'single' and "double" quotes can be used interchangeably ([Why?](#rationale)).
 
 > Default behaviour: All property keys must be quoted.
 
