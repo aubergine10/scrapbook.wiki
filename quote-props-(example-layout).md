@@ -17,8 +17,8 @@ There are four main behaviours ([always](#always), [as-needed](#as-needed), [con
 ```
 
 * **level:**
-  * **`"off"`** _(default)_ - ignore violations (exit code unaffected)
-  * `"warn"` - violations generate warnings (exit code unaffected)
+  * **`"off"`** _(default)_ - ignore violations
+  * `"warn"` - violations generate warnings
   * `"error"` - violations generate errors (exit code `1`)
 * **behavior:**
   * [**`"always"`**](#always) _(default)_ - quotes always required
