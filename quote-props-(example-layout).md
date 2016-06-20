@@ -16,16 +16,16 @@ There are four main behaviours ([always](#always), [as-needed](#as-needed), [con
 "quote-props": [ "<level>", "<behavior>", { "<modifier>": <value> } ]
 ```
 
-* **level:**
+- **level:**
   * **`"off"`** _(default)_ - ignore violations
   * `"warn"` - violations generate warnings
   * `"error"` - violations generate errors (exit code `1`)
-* **behavior:**
+- **behavior:**
   * [**`"always"`**](#always) _(default)_ - quotes always required
   * [`"as-needed"`](#as-needed) - ensure necessary quotes, prevent useless quotes
   * [`"consistent"`](#consistent) - consistent quoting per object; if quotes are used for one key they must be used for all keys of that object
   * [`"consistent-as-needed"`](#consistent-as-needed) - prevent useless quoting if no keys for an object need quotes, otherwise same as `"consistent"`
-* **modifier:** - _applicable to `"as-needed"` and `"consistent-as-needed"` behaviors_
+- **modifier:** - _applicable to `"as-needed"` and `"consistent-as-needed"` behaviors_
   * [`"keywords"`](#keywords) - if **`false`** _(default)_, keys named with reserved words (eg. `{new: 'bar'}`) don't require quotes. If `true`, keys named with reserved words must be quoted (eg. `{"new": 'bar'}`).
   * [`"numbers"`](#numbers) - if **`false`** _(default)_, numeric property keys will be ignored. If `true`, numeric property keys must be quoted.
   * [`"unnecessary"`](#unnecessary) - if **`true`** _(default)_, useless quotes will be reported. If `false`, useless quotes will be ignored - this is useful when you _only_ care about quoting keys named with reserved words (see `"keywords"` option above).
