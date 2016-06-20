@@ -4,7 +4,7 @@
 
 ## Overview
 
-Enforce a quoting policy for property keys within object literal definitions. ([Why?](#rationale))
+Enforce a quoting policy for property keys within object literal definitions. ([_why?_](#rationale))
 
 > Default behaviour: All property keys must be quoted.
 
