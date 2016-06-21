@@ -36,4 +36,5 @@ If you've messed up your branches, eg. by forgetting to start from `master` and 
 git checkout master
 git checkout -b branch_name
 git cherry-pick put_commit_hash_here
+git push origin your_new_branch_name
 ```
