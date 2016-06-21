@@ -1,3 +1,7 @@
+## General workflow
+
+Via: @ilyavolodin
+
 How do you update your local repository? Here's what you should do (assuming you are on master)
 
 ```
@@ -21,3 +25,15 @@ git push origin your_new_branch_name // update your fork's branch
 ```
 
 If you want one commit per PR, you have to create a new branch for each commit. Also it depends where you create branch from, you should always create your new branches from master, otherwise you will pull the changes from the branch you are currently on into a new branch.
+
+## Digging out of a mess
+
+Via: @kaicataldo
+
+If you've messed up your branches, eg. by forgetting to start from `master` and instead started a new branch from an earlier branch, you can ["cherry pick"](https://git-scm.com/docs/git-cherry-pick) commits in to new branches.
+
+```
+git checkout master
+git checkout -b branch_name
+git cherry-pick put_commit_hash_here
+```
