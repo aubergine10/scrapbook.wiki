@@ -118,7 +118,9 @@ Example of rule with variadic options:
     ## Options
 
     ```
-    "your-rule-name": "<level>", "<behavior>"
+    "your-rule-name": "<level>"
+    
+    "your-rule-name": [ "<level>", "<behavior>" ]
     
     "your-rule-name": [ "<level>", "<behavior>", { "<modifier>": <value> } ]
     ```
