@@ -1,6 +1,6 @@
 # Rule Documentation Style Guide
 
-Documentation for rules must follow this style guide, in addition to the [Markdown Style Guide].
+Documentation for rules must follow this style guide, in addition to the [Markdown Style Guide](Markdown Style Guide).
 
 ## Target audience
 
@@ -54,4 +54,37 @@ The basic heading template for rule documentation is as follows:
 ## Recommendations
 ```
 
+## Content Guidelines
+
 The following sections describe the content requirements for each of the heading shown above.
+
+### Rule summary (rule-name)
+
+The opening heading should summarise the rule in less than 8 words, for example:
+
+```
+# Quoting Style for Property Names (quote-props)
+```
+
+### Overview
+
+Introduce the rule to the reader as clearly as possible:
+
+* What the rule enforces or prevents, with link to Rationale section
+* Default behaviour of rule (as a block quote)
+* Summary of additional behaviours and modifiers (linked where possible)
+
+Example (link anchors trimmed for clarity):
+
+```
+## Overview
+
+Enforce a quoting policy for property keys within object literal
+definitions. See [Rationale](#) for reasoning.
+
+> Default behaviour: All property keys must be quoted.
+
+There are four main behaviours ([always](#), [as-needed](#),
+[consistent](#) and [consistent-as-needed](#)), plus modifiers
+for specific scenarios such as [numeric](#) and [keyword](#) keys.
+```
