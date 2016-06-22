@@ -29,7 +29,7 @@ git pull --rebase upstream master
 git checkout -b your_new_branch_name
 ```
 
-> > If you get an `'upstream'` error, follow [these instructions](http://eslint.org/docs/developer-guide/development-environment#step-3-add-the-upstream-source). If you get an `SSH Key Audit` error, follow [these instructions](https://help.github.com/articles/error-we-re-doing-an-ssh-key-audit/).
+> If you get an `'upstream'` error, follow [these instructions](http://eslint.org/docs/developer-guide/development-environment#step-3-add-the-upstream-source). If you get an `SSH Key Audit` error, follow [these instructions](https://help.github.com/articles/error-we-re-doing-an-ssh-key-audit/).
 
 ### Style guide
 
