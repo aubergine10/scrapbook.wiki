@@ -77,6 +77,8 @@ TODO: image
 
 Having created a pull request, automatic tests will check for some common mistakes.
 
+> The problem blocks below could be moved to separate page to aid linking and reduce clutter in this doc.
+
 **Problem: Commit Message**
 
 You'll see something like this:
