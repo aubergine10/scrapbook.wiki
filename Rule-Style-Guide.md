@@ -150,6 +150,8 @@ State where the options can be used and give examples. Include a link to the con
 
 Example:
 
+    ### Usage
+    
     This rule can be enabled/disabled at project, file and block level.
     Defaults (shown below) are used for any unspecified options.
 
