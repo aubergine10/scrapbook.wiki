@@ -15,7 +15,7 @@ If you haven't already done so:
 
 * Set up your [development environment](http://eslint.org/docs/developer-guide/development-environment)
 * Sign the online [Contributor License Agreement](https://contribute.jquery.org/cla) with your name and email
-* Ensure your git [name](https://help.github.com/articles/setting-your-username-in-git/) and [email](https://help.github.com/articles/setting-your-email-in-git/) match that of the CLA:
+* Ensure your git [name](https://help.github.com/articles/setting-your-username-in-git/) and [email](https://help.github.com/articles/setting-your-email-in-git/) match that of the CLA
 
 ## Step 2: Editing
 
@@ -92,7 +92,7 @@ In almost every case this will be due to markdown formatting:
 * In the AppVeyor panel, click the "Details" link on the left
 * Scroll to the bottom of the resulting page and look for "Validating Markdown Files", an example is shown below:
 
-TODO: image
+![Markdown Error Example](markdown-error-example.png)
 
 You can reference the error ID (e.g. `MD031`) in our [Markdown Style Guide](#) to find out what changes to make.
 
