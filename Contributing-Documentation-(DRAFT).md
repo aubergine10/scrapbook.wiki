@@ -81,7 +81,7 @@ Having created a pull request, automatic tests will check for some common mistak
 
 You'll see something like this:
 
-![Commit Message Error](pr-commit-message)
+![Commit Message Error](pr-commit-message.png)
 
 You can fix this via your web browser - click on the "Commits" tab at the top of your pull request:
 
