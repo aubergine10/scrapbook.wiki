@@ -20,11 +20,11 @@ With so many rules, it's important to enable users to consume pertinent informat
 
 Bad:
 
-> The <whatever> rule allows you to enforce <something>
+> The \<whatever> rule allows you to enforce \<something> ...
 
 Good:
 
-> Enforce <something>
+> Enforce \<something> ...
 
 ## Document Structure
 
