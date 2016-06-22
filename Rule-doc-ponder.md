@@ -1,3 +1,5 @@
+> This is a ponder of alternate layout for rule docs
+
 # `arrow-body-style` (rule)
 
 > ### Brace pattern for arrow function bodies.
