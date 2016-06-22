@@ -1,4 +1,4 @@
-> Just pondering different heading order, in particular to state purpose of rule and it's options right at top of page.
+> For more details, see [Rule Documentation Style Guide](Rule Style Guide)
 
 # Quoting Style for Property Names (quote-props)
 
