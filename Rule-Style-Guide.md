@@ -28,31 +28,29 @@ Good:
 
 The basic heading template for rule documentation is as follows:
 
-```
-# Rule summary (rule-name)
-
-## Overview
-
-## Options
-
-### Usage
-
-### Compatibility (optional)
-
-## Examples
-
-### option (optional)
-
-#### modifier (conditional)
-
-### modifier (conditional)
-
-## Rationale
-
-### Topic (optional)
-
-## Recommendations
-```
+    # Rule summary (rule-name)
+    
+    ## Overview
+    
+    ## Options
+    
+    ### Usage
+    
+    ### Compatibility (optional)
+    
+    ## Examples
+    
+    ### option (optional)
+    
+    #### modifier (conditional)
+    
+    ### modifier (conditional)
+    
+    ## Rationale
+    
+    ### Topic (optional)
+    
+    ## Recommendations
 
 ## Content Guidelines
 
@@ -62,9 +60,7 @@ The following sections describe the content requirements for each of the heading
 
 The opening heading should summarise the rule in less than 8 words, for example:
 
-```
-# Quoting Style for Property Names (quote-props)
-```
+    # Quoting Style for Property Names (quote-props)
 
 There should be no body text between this heading and the "Overview" heading.
 
@@ -78,24 +74,22 @@ Introduce rule features to the reader as concisely as possible:
 
 Example (link anchors trimmed for clarity):
 
-```
-## Overview
+    ## Overview
+    
+    Enforce a quoting policy for property keys within object literal
+    definitions. See [Rationale](#) for reasoning.
+    
+    > Default behaviour: All property keys must be quoted.
+    
+    There are four main behaviours ([always](#), [as-needed](#),
+    [consistent](#) and [consistent-as-needed](#)), plus modifiers
+    for specific scenarios such as [numeric](#) and [keyword](#) keys.
 
-Enforce a quoting policy for property keys within object literal
-definitions. See [Rationale](#) for reasoning.
-
-> Default behaviour: All property keys must be quoted.
-
-There are four main behaviours ([always](#), [as-needed](#),
-[consistent](#) and [consistent-as-needed](#)), plus modifiers
-for specific scenarios such as [numeric](#) and [keyword](#) keys.
-```
-
-## Options (and Usage)
+### Options (and Usage)
 
 Even if the rule has no custom options, this section is still mandatory - because it will confirm to the reader that the rule has no special options.
 
-### Options pattern(s) summary
+#### Pattern(s) summary
 
 If the rule has no special options:
 
@@ -104,6 +98,8 @@ If the rule has no special options:
     ```
     "your-rule-name": "<level>"
     ```
+
+Strings must always be `"double quoted"`. Changeable parts of the pattern should be in `"<brackets>"`. Boolean and number values should not be quoted.
 
 Example of rule with variadic options patterns:
 
@@ -115,9 +111,9 @@ Example of rule with variadic options patterns:
     "your-rule-name": [ "<level>", "<behavior>", { "<modifier>": <value> } ]
     ```
 
-Using words like `behavior` and `modifier` make subsequent documentation much easier to comprehend.
+Using words like `behavior` and `modifier` make subsequent documentation much easier to comprehend. Other common words applicable to rules include: `pattern`, `alias`, `list`, `exclusions`, etc. The word `level` should be used consistently across all patterns to depict the warning level option.
 
-### Options list
+#### Values summary
 
 A nested bullet list then describes each of the options, for example:
 
@@ -145,3 +141,5 @@ Where possible, options and/or values should be linked to headings in the Exampl
 Summaries should be as brief as possible, with most pertinent information at the start of the sentence. Links within option/value summaries should be used avoided where possible.
 
 More detailed information about options and values can be provided in the Examples and/or Rationale sections.
+
+#### Usage
