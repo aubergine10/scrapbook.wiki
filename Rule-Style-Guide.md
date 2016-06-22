@@ -148,7 +148,8 @@ State where the options can be used and give examples. Include a link to the con
 
 Example:
 
-    This rule can be enabled/disabled at file, block and project level. Defaults (shown below) are used for any unspecified options.
+    This rule can be enabled/disabled at file, block and project level.
+    Defaults (shown below) are used for any unspecified options.
     
     File and block level - Inline block comments:
     
