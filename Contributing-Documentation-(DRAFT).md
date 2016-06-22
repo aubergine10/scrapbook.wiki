@@ -79,7 +79,7 @@ Having created a pull request, automatic tests will check for some common mistak
 
 If the tests fail, you'll see something like this:
 
-TODO: image
+![PR Tests Fail](pr-test-fail.png)
 
 **Problem: jQuery Foundation CLA**
 
@@ -102,7 +102,7 @@ Each time you [commit updates](#commit-updates) to your branch, the tests will s
 
 Once all the tests are passing, you'll see something like this:
 
-TODO: image
+![PR Tests Pass](pr-test-pass.png)
 
 ### Review process
 
@@ -124,7 +124,7 @@ git checkout your_existing_branch_name
 
 Then make your changes.
 
-Then commit your changes (if installed, you can use the Desktop App to do this step instead):
+Finally, commit your changes (if installed, you can use the Desktop App to do this step instead):
 
 ```
 git add -A
