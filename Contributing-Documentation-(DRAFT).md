@@ -77,15 +77,31 @@ TODO: image
 
 Having created a pull request, automatic tests will check for some common mistakes.
 
-If the tests fail, you'll see something like this:
+**Problem: Commit Message**
 
-![PR Tests Fail](pr-test-fail.png)
+You'll see something like this:
+
+![Commit Message Error](pr-commit-message)
+
+You can fix this via your web browser - click on the "Commits" tab at the top of your pull request:
+
+![PR tabs](pr-tabs.png)
+
+Then edit either the title or description as necessary.
 
 **Problem: jQuery Foundation CLA**
+
+You will see something like this:
+
+![PR jQuery CLA](pr-jquery-cla.png)
 
 Assuming you signed the CLA, the most likely problem will be a mismatch between the name/email you signed with and those associated with your GitHub account. Follow the links in the error message for instructions on how to resolve the issue.
 
 **Problem: Continuous Integration**
+
+You will see something like this:
+
+![PR Tests Fail](pr-test-fail.png)
 
 In almost every case this will be due to markdown formatting:
 
@@ -124,11 +140,12 @@ git checkout your_existing_branch_name
 
 Then make your changes.
 
-Finally, commit your changes (if installed, you can use the Desktop App to do this step instead):
+Finally, commit your changes:
 
 ```
-git add -A
-git commit
+$ git add -A
+$ git commit --amend --no-edit
+$ git push origin your_existing_branch_name -f
 ```
 
 The commit will automatically be added to your pull request, causing the automatic tests to restart in the process.
