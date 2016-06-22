@@ -2,7 +2,7 @@
 
 This guide covers generic formatting guidelines which apply to all markdown-based documentation in the ESLint project.
 
-For details of additional style guides, for example additional requirements when editing Rule documentation, see our [Contributing: Documentation](Contributing Documentation\(DRAFT\)#style-guide) guide.
+For details of additional style guides, for example additional requirements when editing Rule documentation, see our [Contributing: Documentation](Contributing Documentation \(DRAFT\)#style-guide) guide.
 
 ## Markdown Format
 
