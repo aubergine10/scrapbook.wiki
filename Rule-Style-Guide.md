@@ -143,3 +143,32 @@ Summaries should be as brief as possible, with most pertinent information at the
 More detailed information about options and values can be provided in the Examples and/or Rationale sections.
 
 #### Usage
+
+State where the options can be used and give examples. Include a link to the configuration guide.
+
+Example:
+
+    This rule can be enabled/disabled at file, block and project level. Defaults (shown below) are used for any unspecified options.
+    
+    File and block level - Inline block comments:
+    
+    ```
+    /* eslint "your-rule-name": [ "off", "always", {
+      "modifier": value,
+      ...
+    } ] */
+    ```
+
+    Project level - JSON object in an `.eslintrc` or `package.json` file:
+    
+    ```
+    "your-rule-name": [ "off", "always", {
+      "modifier": value,
+      ...
+    } ],
+    ```
+    
+    See [Configuring Rules](../user-guide/configuring#configuring-rules)
+    for more details.
+
+Note how a trailing comma is included in the JSON example.
