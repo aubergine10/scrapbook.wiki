@@ -2,7 +2,7 @@
 
 Documentation for rules must follow this style guide, in addition to the [Markdown Style Guide](Markdown Style Guide).
 
-A [example document](Example Rule Doc] is available to illustrate this guide.
+A [example document](Example Rule Doc) is available to illustrate this guide.
 
 ## Target audience
 
@@ -187,11 +187,13 @@ Example:
     object shown above:
     
     ```
-    /* <json> */
+    /* eslint <json> */
     ```
     
     See [Configuring Rules](../user-guide/configuring#configuring-rules)
     for more details.
+
+Inline block comment should have spacing inside the `/* ... */`, the rule name should be in `"double-quotes"`.
 
 Specific examples of inline comments can be shown in the Examples section.
 
@@ -203,31 +205,100 @@ If compatibility exists between the rule and JSHint, JSLint or JSCS, describe th
 
 The examples section illustrates the code patterns the rule will find acceptable or unacceptable for various option combinations (if applicable).
 
-    ## Examples
-
-Before we look at option-specific sub-headings, we'll examine the scenario where a rule has no custom options. In this case, and this case alone, there will be no subheadings. Instead, the code samples will be put directly under the level 2 "Examples" heading. For example:
+If the rule has no custom options, code samples will be placed directly under the level 2 Examples heading like so:
 
     ## Examples
     
+    <optional intro text>
+    
+    <code fences>
+
+Otherwise, each custom option gets its own level 3 heading based on the option name, for example:
+
+    ## Examples
+    
+    <optional intro text>
+    
+    ### <option-name>
+    
+    <keyword>: <summary>
+    
+    <optional description>
+    
+    <optional links to modifier/filter/etc options>
+    
+    <code fences>
+
+Where:
+
+* `<optional intro text>` - only use if it significantly improves readability
+* `<option-name>` - an option from the [options list](#options list), but unquoted plain text
+* `<type>` - the option type, derived from the [options overview](#options-overview), for example: `Behaviour`
+* `<summary>` - a short summary of what the option does, often a copy-and-paste from the [options list](#options list)
+* `<optional description>` - if beneficial, provide additional descriptive information about the option
+    * In many cases, verbose information would be better in the Rationale section
+* `<optional links>` - links to options that affect the operation of the option currently being described
+* `<code fences>` - examples of code patterns the rule accepts or rejects
+
+#### code fences
+
     **Valid** patterns for this rule:
     
     ```js
-    /* eslint "your-rule-name": "error" */
+    /* eslint <json> */
     
-    code samples
+    <code samples>
     ```
     
     **Invalid** patterns for this rule:
     
     ```js
-    /* eslint "your-rule-name": "error" */
+    /* eslint <json> */
     
-    code samples
+    <code samples>
     ```
 
-We call the text directly above a code fence the "caption". The content of the caption determines if any styling is applied to the code fence.
+##### captions 
 
-* **Green, "thumbs up"**: `Valid` or `Correct`
-* **Red, "thumbs down"**: `Invalid` or `Incorrect`
+Captions, the text directly above a code fence, can contain _trigger words_ which cause additional styling to be applied on our website:
 
-bleh
+* `Valid` or `Correct` ⟶ Green background + "thumbs up" icon
+* `Invalid` or `Incorrect` ⟶ Red background + "thumbs down" icon
+
+If there are multiple code fences beneath a caption, only the first three will have the styling applied. If you need more than three code examples, either add additional captions or merge examples in to a single code fence.
+
+If you merge examples in to a single code fence, use comments to clearly separate the examples:
+
+    ```
+    /* eslint <json> */
+    
+    <code sample>
+    
+    // <comment, eg. In ES6...>
+    <code sample>
+    ```
+
+##### block comment
+
+In the block comment, `<json>` should be a JSON object like that in [options usage](#options-usage), but with relevant options defined. Keep it as brief as possible, remove any markup associated with default settings.
+
+There must also be a blank line between the block comment and the first line of code.
+
+**Incorrect:**
+
+    ```
+    /* eslint [ "some-rule", "always", {
+      "bunch": "of defaults",
+      ...
+    } ] */
+    <code sample>
+    ```
+
+**Correct:**
+
+    ```
+    /* eslint [ "some-rule", "always" ] */
+    
+    <code sample>
+    ```
+
