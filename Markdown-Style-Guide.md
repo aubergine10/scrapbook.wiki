@@ -6,7 +6,7 @@ For details of additional style guides, for example additional requirements when
 
 ## Markdown Format
 
-ESLint documentation _must_ use [GitHub Flavoured Markdown](https://guides.github.com/features/mastering-markdown/).
+We use [GitHub Flavoured Markdown](https://guides.github.com/features/mastering-markdown/).
 
 ## Linting Rules
 
