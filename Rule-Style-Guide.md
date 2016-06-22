@@ -93,7 +93,7 @@ for specific scenarios such as [numeric](#) and [keyword](#) keys.
 
 ## Options (and Usage)
 
-> Even if the rule has no custom options, this section is still mandatory - because it will confirm to the reader that the rule has no special options.
+Even if the rule has no custom options, this section is still mandatory - because it will confirm to the reader that the rule has no special options.
 
 ### Options pattern(s) summary
 
