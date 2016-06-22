@@ -232,7 +232,7 @@ Otherwise, each custom option gets its own level 3 heading based on the option n
 Where:
 
 * `<optional intro text>` - only use if it significantly improves readability
-* `<option-name>` - an option from the [options list](#options list), but unquoted plain text
+* `<option-name>` - an option from the [options list](#options-list), but unquoted plain text
 * `<type>` - the option type, derived from the [options overview](#options-overview), for example: `Behaviour`
 * `<summary>` - a short summary of what the option does, often a copy-and-paste from the [options list](#options list)
 * `<optional description>` - if beneficial, provide additional descriptive information about the option
