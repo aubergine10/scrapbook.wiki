@@ -284,7 +284,7 @@ In the block comment, `<json>` should be a JSON object like that in [options usa
 
 There must also be a blank line between the block comment and the first line of code.
 
-**Incorrect:**
+Example of **Incorrect** code fence pattern:
 
     ```
     /* eslint [ "some-rule", "always", {
@@ -294,7 +294,7 @@ There must also be a blank line between the block comment and the first line of 
     <code sample>
     ```
 
-**Correct:**
+Example of **Correct** code fence pattern (default options removed, blank line after block comment):
 
     ```
     /* eslint [ "some-rule", "always" ] */
