@@ -46,9 +46,9 @@ The basic heading template for rule documentation is as follows:
     
     ### option (optional)
     
-    #### modifier (conditional)
+    #### modifier/filter (conditional)
     
-    ### modifier (conditional)
+    ### modifier/filter (conditional)
     
     ## Rationale
     
@@ -213,7 +213,7 @@ If the rule has no custom options, code samples will be placed directly under th
     
     <code fences>
 
-Otherwise, each custom option gets its own level 3 heading based on the option name, for example:
+Otherwise, each custom option gets its own level 3 or 4 heading based on the option name, for example:
 
     ## Examples
     
@@ -232,8 +232,8 @@ Otherwise, each custom option gets its own level 3 heading based on the option n
 Where:
 
 * `<optional intro text>` - only use if it significantly improves readability
-* `<option-name>` - an option from the [options list](#options-list), but unquoted plain text
-* `<type>` - the option type, derived from the [options overview](#options-overview), for example: `Behaviour`
+* `<option-name>` - an option or value from the [options list](#options-list), but _unquoted plain text_
+* `<keyword>` - the option type, derived from the [options overview](#options-overview), for example: `Behaviour`
 * `<summary>` - a short summary of what the option does, often a copy-and-paste from the [options list](#options-list)
 * `<optional description>` - if beneficial, provide additional descriptive information about the option
     * In many cases, verbose information would be better in the Rationale section
@@ -242,14 +242,8 @@ Where:
 
 #### code fences
 
-    **Valid** patterns for this rule:
-    
-    ```js
-    /* eslint <json> */
-    
-    <code samples>
-    ```
-    
+Clearly illustrate acceptable and unacceptable patterns for a specific rule configuration.
+
     **Invalid** patterns for this rule:
     
     ```js
@@ -257,8 +251,26 @@ Where:
     
     <code samples>
     ```
+    
+    **Valid** patterns for this rule:
+    
+    ```js
+    /* eslint <json> */
+    
+    <code samples>
+    ```
 
-##### captions 
+In most cases, two code fences will be required - valid and invalid. However, in some cases, only one will be required, for example if a modifier only adds additional valid patterns, you might have something like this:
+
+    Additional **Valid** patterns for this rule with the `<json>` modifier:
+    
+    ```js
+    /* eslint <json> */
+    
+    <code samples>
+    ```
+
+##### captions
 
 Captions, the text directly above a code fence, can contain _trigger words_ which cause additional styling to be applied on our website:
 
@@ -302,3 +314,95 @@ Example of **Correct** code fence pattern (default options removed, blank line a
     <code sample>
     ```
 
+##### code samples
+
+Clearly depict patterns that the rule recognises as valid or invalid. When highlighting the difference between valid and invalid, prefer re-using same invalid code but with correct syntax for the valid example so the reader can see clearly what needs to change to make something valid.
+
+Don't put any extraneous code in to samples - the focus should be entirely on the pattern, not supplementary artefacts to try and make the code look real.
+
+#### modifier examples
+
+For sake of brevity, in this section we will refer to main options as "behaviors", and options which modify them as "modifiers". Depending on the nature of your rule, alternate words might be more applicable for your documentation - see [options overview](#options-overview) for examples.
+
+##### modifier headings
+
+The heading level depends on the specificity of the modifier (how many behaviours does it affect):
+
+* Level 3 - _multiple_ behaviours affected
+* Level 4 - _single_ behaviour affected; modifier heading should be nested under that behaviors' heading
+
+The text for modifier headings can sometimes be tricky, especially if it is somewhat complicated in nature. However, there are common scenarios which yield simple headings...
+
+If the _modifier value_ is a boolean, it is safe to assume that the _default value_ has already been described by associated _behavior_ examples. In this case, so long as there are no existing headings based on the _modifier_ name, just use the modifier name:
+
+    ### <modifier>
+    
+    ...
+
+In cases where the heading is already in use, or where the modifier value can have more than two values, use the following heading pattern:
+
+    ### <modifier>: <value>
+    
+    ...
+
+If a modifier affects multiple behaviors, but in notably different ways, consider including the behavior name as part of the heading pattern:
+
+    ### <behavior>, <modifier>: <value>
+
+If something even more elaborate is required, just make sure you don't end up putting JSON objects in headings (it would look ugly and be difficult to link to).
+
+##### interlinking
+
+Provide links to make it easy for readers to jump between behaviors and modifiers; this also makes it obvious which behaviors have modifiers, and which behaviors a specific modifier affects.
+
+For example, a behavior might look like this (links trimmed for sake of clarity):
+
+    ### <behavior>
+    
+    Behavior: <summary>
+    
+    Modifiers: [<modifier>](#), ...
+
+Then the modifiers provide a link back, for example:
+
+    ### <modifier>
+    
+    > Modifier for [`"<behavior>"`](#) and [`"<beehavior>"`](#) behaviors.
+
+The use of a blockquote (`>`) helps to clearly differentiate a modifier example from a behavior example.
+
+Note also how the language introduced in the [options summary](#options-summary) section is still being used in the examples section.
+
+##### modifier options
+
+Under the blockquote that links the modifier back to behaviours, it's useful to reiterate the possible values for the modifer; an ideal opportunity to provide more detailed information that you might have omitted from the [options list](#options-list) earlier for sake of brevity.
+
+    * **<value>** _(default)_ - <summary>
+    * <value> - <summary>
+    * ...
+
+Assuming the default option has already been explained in associated behavior examples, there's little point in describing it verbosely or providing additional examples for it.
+
+### Rationale (Topic)
+
+Describe the rationale behind the rule and its various options. Essentially, why was the rule made in the first place, and why does it have different options (if applicable). If there are multiple viewpoints to cover, use additional topic headings as necessary (but avoid nesting topics within topics).
+
+    ## Rationale
+    
+    <descriptive text>
+    
+    ### <Topic>
+    
+    <descriptive text>
+    
+    ...
+
+The rationale should set out different perspectives where possible, but avoid being opinionated. No rule is too important to turn off!
+
+## Recommendations
+
+Provide recommendations on:
+
+* When to use or not use the rule (eg. ES6 specific rules should not be used for ES3/5 environments)
+* Related rules (if applicable)
+* Further reading (if applicable)
