@@ -35,8 +35,8 @@ git checkout -b your_new_branch_name
 
 You are now ready to start editing the documents, which are all based on [GFM](https://guides.github.com/features/mastering-markdown/). If you haven't already done so, review the style guides:
 
-* [Markdown Style Guide](#) - linting rules we apply to GFM
-* [Rule Style Guide](#) - guidance for rule documentation
+* [Markdown Style Guide](Markdown Style Guide) - linting rules we apply to GFM
+* [Rule Style Guide](Rule Style Guide) - guidance for rule documentation
 
 Because we have a review process (Step 3), keep your edits focussed, ideally on a single file. This will make it easier to do perform additional changes that may arise during the review process.
 
@@ -112,7 +112,7 @@ In almost every case this will be due to markdown formatting:
 
 ![Markdown Error Example](markdown-error-example.png)
 
-You can reference the error ID (e.g. `MD031`) in our [Markdown Style Guide](#) to find out what changes to make.
+You can reference the error ID (e.g. `MD031`) in our [Markdown Style Guide](Markdown Style Guide) to find out what changes to make.
 
 **Restarting tests**
 
