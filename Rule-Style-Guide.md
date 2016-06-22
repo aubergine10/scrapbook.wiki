@@ -41,15 +41,15 @@ The basic heading template for rule documentation is as follows:
 
 ## Examples
 
-### option
+### option (optional)
 
-#### option which is specific to only one other option
+#### modifier (conditional)
 
-### option
+### modifier (conditional)
 
 ## Rationale
 
-### Topics (optional)
+### Topic (optional)
 
 ## Recommendations
 ```
@@ -66,11 +66,13 @@ The opening heading should summarise the rule in less than 8 words, for example:
 # Quoting Style for Property Names (quote-props)
 ```
 
+There should be no body text between this heading and the "Overview" heading.
+
 ### Overview
 
 Introduce rule features to the reader as concisely as possible:
 
-* What the rule enforces or prevents, with link to Rationale section
+* What it enforces or prevents, with link to Rationale section
 * Default behaviour of rule (as a block quote)
 * Summary of additional behaviours and modifiers (linked where possible)
 
@@ -91,7 +93,19 @@ for specific scenarios such as [numeric](#) and [keyword](#) keys.
 
 ## Options (and Usage)
 
-Summarize available option syntax patterns, for example:
+> Even if the rule has no custom options, this section is still mandatory - because it will confirm to the reader that the rule has no special options.
+
+### Options pattern(s) summary
+
+If the rule has no special options:
+
+    ## Options
+    
+    ```
+    "your-rule-name": "<level>"
+    ```
+
+Example of rule with variadic options patterns:
 
     ## Options
 
@@ -101,4 +115,33 @@ Summarize available option syntax patterns, for example:
     "your-rule-name": [ "<level>", "<behavior>", { "<modifier>": <value> } ]
     ```
 
-This clarifies how options should be defined and simplifies option description (because you don't need to describe in words where an option appears).
+Using words like `behavior` and `modifier` make subsequent documentation much easier to comprehend.
+
+### Options list
+
+A nested bullet list then describes each of the options, for example:
+
+```
+* **level:**
+    * **`"off"`** _(default)_ - ignore violations
+    * `"warn"` - violations generate warnings
+    * `"error"` - violations generate errors (exit code 1)
+* **behavior:**
+    * [**`"foo"`**](#) _(default)_ - foo summary
+    * `"bar"` - bar summary
+* **modifier:** _applicable to `"foo"` behavior_
+    * [`"baz"`](#) - if **`bool`** _(default)_ then ...; if `bool` then ...
+    * [`"qux"`](#):
+        * `"value"` _(default)_ - summary
+        * ...
+```
+
+Options and values should always be written in `code spans`, including `"quotes"` if applicable, except when they appear in headings. In headings they should just be plain unquoted text.
+
+Default values should always be hoisted to the top of the list. Default options should be in **bold** text. Italic _(Default)_ text should appear immediately after any default option or value.
+
+Where possible, options and/or values should be linked to headings in the Examples section of the document.
+
+Summaries should be as brief as possible, with most pertinent information at the start of the sentence. Links within option/value summaries should be used avoided where possible.
+
+More detailed information about options and values can be provided in the Examples and/or Rationale sections.
