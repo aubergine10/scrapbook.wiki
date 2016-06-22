@@ -89,6 +89,8 @@ Example (link anchors trimmed for clarity):
 
 Even if the rule has no custom options, this section is still mandatory - because it will confirm to the reader that the rule has no special options.
 
+All options _must_ be listed in this section so the reader can see at-a-glance what's available to them.
+
 #### Pattern(s) summary
 
 If the rule has no special options:
@@ -148,17 +150,8 @@ State where the options can be used and give examples. Include a link to the con
 
 Example:
 
-    This rule can be enabled/disabled at file, block and project level.
+    This rule can be enabled/disabled at project, file and block level.
     Defaults (shown below) are used for any unspecified options.
-    
-    File and block level - Inline block comments:
-    
-    ```
-    /* eslint "your-rule-name": [ "off", "always", {
-      "modifier": value,
-      ...
-    } ] */
-    ```
 
     Project level - JSON object in an `.eslintrc` or `package.json` file:
     
@@ -166,10 +159,17 @@ Example:
     "your-rule-name": [ "off", "always", {
       "modifier": value,
       ...
-    } ],
+    } ]
+    ```
+    
+    File and block level - inline block comments containing the JSON
+    object shown above:
+    
+    ```
+    /* <json> */
     ```
     
     See [Configuring Rules](../user-guide/configuring#configuring-rules)
     for more details.
 
-Note how a trailing comma is included in the JSON example.
+Specific examples of inline comments can be shown in the Examples section.
