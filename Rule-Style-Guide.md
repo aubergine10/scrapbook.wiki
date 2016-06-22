@@ -2,6 +2,8 @@
 
 Documentation for rules must follow this style guide, in addition to the [Markdown Style Guide](Markdown Style Guide).
 
+A [example document](Example Rule Doc] is available to illustrate this guide.
+
 ## Target audience
 
 TODO: some notes here about target audience
