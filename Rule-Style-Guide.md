@@ -91,7 +91,7 @@ Even if the rule has no custom options, this section is still mandatory - becaus
 
 All options _must_ be listed in this section so the reader can see at-a-glance what's available to them.
 
-#### Pattern(s) summary
+#### options overview
 
 If the rule has no special options:
 
@@ -103,7 +103,7 @@ If the rule has no special options:
 
 Strings must always be `"double quoted"`. Changeable parts of the pattern should be in `"<brackets>"`. Boolean and number values should not be quoted.
 
-Example of rule with variadic options patterns:
+Example of rule with variadic options:
 
     ## Options
 
@@ -115,7 +115,7 @@ Example of rule with variadic options patterns:
 
 Using words like `behavior` and `modifier` make subsequent documentation much easier to comprehend. Other common words applicable to rules include: `pattern`, `alias`, `list`, `exclusions`, etc. The word `level` should be used consistently across all patterns to depict the warning level option.
 
-#### Values summary
+#### options list
 
 A nested bullet list then describes each of the options, for example:
 
@@ -128,7 +128,7 @@ A nested bullet list then describes each of the options, for example:
     * [**`"foo"`**](#) _(default)_ - foo summary
     * `"bar"` - bar summary
 * **modifier:** _applicable to `"foo"` behavior_
-    * [`"baz"`](#) - if **`bool`** _(default)_ then ...; if `bool` then ...
+    * [`"baz"`](#) - if **`bool`** _(default)_ then ...; if ...
     * [`"qux"`](#):
         * `"value"` _(default)_ - summary
         * ...
@@ -144,7 +144,7 @@ Summaries should be as brief as possible, with most pertinent information at the
 
 More detailed information about options and values can be provided in the Examples and/or Rationale sections.
 
-#### Usage
+#### options usage
 
 State where the options can be used and give examples. Include a link to the configuration guide.
 
