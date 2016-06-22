@@ -10,7 +10,7 @@ ESLint documentation _must_ use [GitHub Flavoured Markdown](https://guides.githu
 
 ## Linting Rules
 
-To avoid some common mistakes, our build process includes a markdown linter configured with the rules listed below.
+To avoid some common mistakes, our build process includes [markdown linting](https://github.com/DavidAnson/markdownlint) configured with the following rules...
 
 ### MD003 Header style must be consistent
 
