@@ -68,7 +68,7 @@ The opening heading should summarise the rule in less than 8 words, for example:
 
 ### Overview
 
-Introduce the rule to the reader as clearly as possible:
+Introduce rule features to the reader as concisely as possible:
 
 * What the rule enforces or prevents, with link to Rationale section
 * Default behaviour of rule (as a block quote)
@@ -87,4 +87,16 @@ definitions. See [Rationale](#) for reasoning.
 There are four main behaviours ([always](#), [as-needed](#),
 [consistent](#) and [consistent-as-needed](#)), plus modifiers
 for specific scenarios such as [numeric](#) and [keyword](#) keys.
+```
+
+## Options (and Usage)
+
+Summarize available option syntax patterns, for example:
+
+```
+## Options
+
+"your-rule-name": "<level>", "<behavior>"
+
+"your-rule-name": [ "<level>", "<behavior>", { "<modifier>": <value> } ]
 ```
