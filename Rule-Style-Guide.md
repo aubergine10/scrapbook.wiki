@@ -93,10 +93,12 @@ for specific scenarios such as [numeric](#) and [keyword](#) keys.
 
 Summarize available option syntax patterns, for example:
 
-```
-## Options
+    ## Options
 
-"your-rule-name": "<level>", "<behavior>"
+    ```
+    "your-rule-name": "<level>", "<behavior>"
+    
+    "your-rule-name": [ "<level>", "<behavior>", { "<modifier>": <value> } ]
+    ```
 
-"your-rule-name": [ "<level>", "<behavior>", { "<modifier>": <value> } ]
-```
+This clarifies how options should be defined and simplifies option description (because you don't need to describe in words where an option appears).
