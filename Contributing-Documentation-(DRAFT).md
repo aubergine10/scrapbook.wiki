@@ -83,6 +83,8 @@ You'll see something like this:
 
 ![Commit Message Error](pr-commit-message.png)
 
+> **Important:** Documentation-only update summaries _must_ start with `Docs:` (_not_ "Fix:" or "Update:"). 
+
 You can fix this via your web browser - click on the "Commits" tab at the top of your pull request:
 
 ![PR tabs](pr-tabs.png)
