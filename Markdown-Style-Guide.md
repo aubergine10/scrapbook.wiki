@@ -8,6 +8,13 @@ For details of additional style guides, for example additional requirements when
 
 We use [GitHub Flavoured Markdown](https://guides.github.com/features/mastering-markdown/).
 
+If you're already familiar with GFM, here's a summary of the key things to remember:
+
+* We use triple-backtick code fences, rather than 4-space indenting
+* Blank lines around headings, code, lists
+* Space between `#`, `*` and `>` and subsequent text
+* 4-space indenting for nested list items
+
 ## Linting Rules
 
 To avoid some common mistakes, our build process includes [markdown linting](https://github.com/DavidAnson/markdownlint) configured with the following rules...
