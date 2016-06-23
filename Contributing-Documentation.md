@@ -6,6 +6,8 @@
 > 2. Avoid some common rookie git mistakes
 > 3. Clear guidance on applicable style guides
 > 4. Simplify workflow from contributor perspective - let CI handle the testing
+> 
+> Provide feedback here: https://github.com/eslint/eslint/issues/6465
 
 TODO: Intro text
 
