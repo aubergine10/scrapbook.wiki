@@ -1,3 +1,7 @@
+> This is a draft style guide proposal for ESLint rule documentation
+> 
+> Provide feedback here: https://github.com/eslint/eslint/issues/6465
+
 # Rule Documentation Style Guide
 
 Documentation for rules must follow this style guide, in addition to the [Markdown Style Guide](Markdown Style Guide).
