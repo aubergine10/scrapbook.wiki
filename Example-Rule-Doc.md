@@ -4,7 +4,7 @@
 > 
 > Provide feedback here: https://github.com/eslint/eslint/issues/6465
 
-# Quoting Style for Property Names (quote-props)
+# quote-props: Quoting Style for Property Names
 
 ## Overview
 
