@@ -34,7 +34,7 @@ Good:
 
 Document headings:
 
-    # Rule summary (rule-name)
+    # rule-name: summary
     
     ## Overview
     
@@ -64,11 +64,11 @@ Document headings:
 
 Content for each of the headings above is described below...
 
-### Rule summary (rule-name)
+### rule-name: summary
 
 Opening heading should summarise the rule in less than 8 words, for example:
 
-    # Quoting Style for Property Names (quote-props)
+    #quote-props: Quoting Style for Property Names
 
 There should be no body text between this heading and the "Overview" heading.
 
