@@ -498,3 +498,9 @@ Further reading:
 
 * [Reserved words as property names](http://kangax.github.io/compat-table/es5/#Reserved_words_as_property_names)
 * [Unquoted property names / object keys in JavaScript](https://mathiasbynens.be/notes/javascript-properties)
+
+## Contributing
+
+> This section automatically generated when publishing to website. Content below is just rough example.
+
+If you notice something we've missed or could be improved on, help us by editing the [documentation](#) ([guide](Contributing Documentation)) or [source code](#) ([guide](#)) to make it better. If you run in to problems, please [let us know](#).
