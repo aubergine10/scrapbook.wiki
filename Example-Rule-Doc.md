@@ -503,4 +503,4 @@ Further reading:
 
 > This section automatically generated when publishing to website. Content below is just rough example.
 
-If you notice something we've missed or could be improved on, help us by editing the [documentation](#) ([guide](Contributing Documentation)) or [source code](#) ([guide](#)) to make it better. If you run in to problems, please [let us know](#).
+If you notice something we've missed or could be improved on, you can help us by editing the [documentation](#) ([guide](Contributing Documentation)) or [source code](#) ([guide](#)) to make it better. If you run in to problems, please [let us know](#).
