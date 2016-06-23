@@ -298,6 +298,8 @@ If you merge examples in to a single code fence, use comments to clearly separat
 
 ##### block comment
 
+> Active Discussion: [How should quotes/spaces be used](https://github.com/eslint/eslint/issues/6518)
+
 In the block comment, `<json>` should be a JSON object like that in [options usage](#options-usage), but with relevant options defined. Keep it as brief as possible, remove any markup associated with default settings.
 
 There must also be a blank line between the block comment and the first line of code.
