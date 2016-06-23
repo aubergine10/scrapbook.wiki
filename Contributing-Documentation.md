@@ -53,17 +53,7 @@ git add -A
 git commit
 ```
 
-> **Tip:** If you have GitHub desktop installed, you can use it instead of the two commands above - it provides a clear list of changed files, allowing you to preview the diffs, and a nice interface for entering the commit message (see below).
-
-We use the following pattern for the commit message:
-
-```
-Docs: Summary (issue ref)
-
-More details here if necessary
-```
-
-The summary line _must_ start with `Docs:`, _must_ be 72 characters or less in length. If your edits relate to an existing issue you can reference it in parentheses, for example `(fixes #1234)` or `(refs #5678)`.
+> **Tip:** If you have GitHub desktop installed, you can use it instead of the two commands above - it provides a clear list of changed files, allowing you to preview the diffs, and a nice interface for entering the commit message.
 
 ## Step 3: Review 
 
@@ -74,6 +64,16 @@ After committing your branch, you are now ready to send us a Pull Request (PR). 
 In a browser, go to your fork of the ESLint repository. Above the file list, you should see a prompt to create a pull request for your branch which looks something like this:
 
 TODO: image
+
+We use the following pattern for the PR title:
+
+```
+Docs: Summary (refs #issue)
+```
+
+The summary line _must_ start with `Docs:`, _must_ be 72 characters or less in length.
+
+Optional: Reference an existing issue, for example `(fixes #1234)` or `(refs #5678)`.
 
 ### Validation tests
 
