@@ -1,13 +1,13 @@
-# Contributing: Documentation
-
 > This is a rough draft for a dedicated docs contribution guide, with following objectives:
 > 
 > 1. Focus entirely on docs workflow to ensure clarity of process
-> 2. Avoid some common rookie git mistakes
-> 3. Clear guidance on applicable style guides
+> 2. Avoid some common rookie git mistakes (like the ones I made)
+> 3. Clear guidance on applicable style guides (WIP)
 > 4. Simplify workflow from contributor perspective - let CI handle the testing
 > 
 > Provide feedback here: https://github.com/eslint/eslint/issues/6465
+
+# Contributing: Documentation
 
 TODO: Intro text
 
