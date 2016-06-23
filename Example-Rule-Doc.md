@@ -1,4 +1,5 @@
 > This is a draft example of updated rule doc style.
+>  
 > For more details, see [Rule Documentation Style Guide](Rule Style Guide)
 > 
 > Provide feedback here: https://github.com/eslint/eslint/issues/6465
