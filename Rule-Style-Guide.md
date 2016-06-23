@@ -115,8 +115,6 @@ If the rule has no custom options:
     "your-rule-name": "<level>"
     ```
 
-Strings are `"double quoted"`. Variables are in `"<brackets>"`. Boolean and number values are not quoted.
-
 Example of rule with variadic options:
 
     ## Options
@@ -128,6 +126,8 @@ Example of rule with variadic options:
     
     "your-rule-name": [ "<level>", "<behavior>", { "<modifier>": <value> } ]
     ```
+
+Strings are `"double quoted"`. Variables are in `"<brackets>"`. Boolean and number values are not quoted.
 
 Using words like `behavior` and `modifier` make following documentation easier to write and comprehend. Other common words applicable to rules include: `pattern`, `alias`, `list`, `exclusions`, etc. The word `level` should be used consistently across all patterns to depict the warning level option.
 
