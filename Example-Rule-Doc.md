@@ -14,6 +14,12 @@ Enforce a quoting policy for property keys within object literal definitions. Se
 
 There are four main behaviours ([always](#always), [as-needed](#as-needed), [consistent](#consistent) and [consistent-as-needed](#consistent-as-needed)), plus modifiers for specific scenarios such as [numeric](#numbers) and [keyword](#keywords) keys.
 
+## Dependencies
+
+> This section automatically added during website build process. Deps include ESLint version, environment, etc.
+> 
+> Is there also a need to allow custom deps to be added for specific rules (e.g. allow a "Dependencies" section in the markdown and then add in the auto-generated info when published)?
+
 ## Options
 
 ```
