@@ -1,3 +1,7 @@
+> This is  draft markdown style guide for documentation contributions to ESLint project
+> 
+> Provide feedback here: https://github.com/eslint/eslint/issues/6465
+
 # Markdown Style Guide
 
 This guide covers generic formatting guidelines which apply to all markdown-based documentation in the ESLint project.
