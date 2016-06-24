@@ -1,6 +1,6 @@
 > This is a rough draft of a PR troubleshooting guide, based mostly on the problems I've run in to as a rookie contributor to eslint.
 > 
-> Please provide feedback here: https://github.com/eslint/eslint/issues/6465
+> Provide feedback here: https://github.com/eslint/eslint/issues/6465
 
 # Pull Request Troubleshooting
 
