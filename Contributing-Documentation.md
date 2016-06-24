@@ -34,7 +34,7 @@ git remote add upstream git@github.com:eslint/eslint.git
 
 ## Step 2: Editing
 
-Before you start a new batch of edits, you should always create a new [branch](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) that's based on the `upstream` (main `eslint` repository) `master` branch.
+Before you start a new batch of edits, always create a new [branch](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) that's based on the `upstream` (main `eslint` repository) `master` branch.
 
 ### Create branch
 
