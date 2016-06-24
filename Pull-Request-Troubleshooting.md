@@ -14,11 +14,10 @@ You'll see something like this:
 
 > **Important:** Documentation-only update summaries _must_ start with `Docs:` (_not_ "Fix:" or "Update:"), and they don't need to reference an issue.
 
-You can fix this via your web browser - click on the "Commits" tab at the top of your pull request:
+You can fix this easily in the browser:
 
-![PR tabs](pr-tabs.png)
-
-Then edit either the title or description as necessary.
+* Summary: Click the **Edit** button top-right of the PR page
+* Description: Edit (pencil icon) the opening comment of the PR page
 
 ## Problem: jQuery Foundation CLA
 
