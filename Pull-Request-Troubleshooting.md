@@ -30,6 +30,12 @@ You will see something like this:
 
 ![PR Tests Fail](pr-test-fail.png)
 
+### Code or config PRs
+
+// TODO
+
+### Documentation-only PRs
+
 In almost every case this will be due to markdown formatting:
 
 * In the AppVeyor panel, click the "Details" link on the left
@@ -37,4 +43,4 @@ In almost every case this will be due to markdown formatting:
 
 ![Markdown Error Example](markdown-error-example.png)
 
-You can reference the error ID (e.g. `MD031`) in our [Markdown Style Guide](Markdown Style Guide) to find out what changes to make.
+For more details on an error ID (e.g. `MD031`), see our [Markdown Style Guide](Markdown Style Guide).
