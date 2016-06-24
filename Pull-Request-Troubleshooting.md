@@ -4,7 +4,7 @@
 
 # Pull Request Troubleshooting
 
-This page outlines some of the common issues that arise when sending pull requests.
+Some common problems and how to fix them when sending Pull Requests (PRs) to the ESLint project.
 
 ## Problem: Commit Message
 
