@@ -119,6 +119,7 @@ First, check out the branch again (this ensures it's always based on the upstrea
 git checkout master
 git fetch upstream
 git rebase upstream/master
+git pull origin master
 git checkout my_branch_name
 ```
 
