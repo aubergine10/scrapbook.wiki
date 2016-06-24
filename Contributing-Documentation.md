@@ -71,7 +71,7 @@ git rebase upstream/master
 git push origin my_branch_name
 ```
 
-> **Tip:** If you have GitHub desktop installed, you can use it instead of the two commands above - it provides a clear list of changed files, allowing you to preview the diffs, and a nice interface for entering the commit message.
+> **Tip:** If you have GitHub desktop installed, you can use it instead of the commands above - it provides a clear list of changed files, allowing you to preview the diffs, and a nice interface for entering the commit message.
 
 ## Step 3: Review 
 
@@ -95,7 +95,7 @@ Optional: Reference an existing issue, for example `(fixes #1234)` or `(refs #56
 
 ### Validation tests
 
-Having created a pull request, automatic tests will check for some [common mistakes]((Pull Request Troubleshooting)).
+Having created a pull request, automatic tests will check for some [common mistakes](Pull Request Troubleshooting).
 
 Each time you [commit updates](#commit-updates) to your branch, the tests will start again automatically.
 
