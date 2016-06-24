@@ -41,7 +41,7 @@ Before you start a new batch of edits, always create a new [branch](https://git-
 ```
 git checkout master
 git pull --rebase upstream master
-git checkout -b your_new_branch_name
+git checkout -b my_branch_name -t origin/master
 ```
 
 > `SSH Key Audit` error? [See this](https://help.github.com/articles/error-we-re-doing-an-ssh-key-audit/).
@@ -66,6 +66,9 @@ Once you are happy with your edits, commit them to your branch:
 ```
 git add -A
 git commit
+git fetch upstream
+git rebase upstream/master
+git push origin my_branch_name
 ```
 
 > **Tip:** If you have GitHub desktop installed, you can use it instead of the two commands above - it provides a clear list of changed files, allowing you to preview the diffs, and a nice interface for entering the commit message.
@@ -115,7 +118,7 @@ First, check out the branch again (this ensures it's always based on the upstrea
 ```
 git checkout master
 git pull --rebase upstream master
-git checkout your_existing_branch_name
+git checkout my_branch_name
 ```
 
 Then make your changes.
@@ -125,7 +128,7 @@ Finally, commit your changes:
 ```
 $ git add -A
 $ git commit --amend --no-edit
-$ git push origin your_existing_branch_name -f
+$ git push origin my_branch_name -f
 ```
 
 The commit will automatically be added to your pull request, causing the automatic tests to restart in the process.
