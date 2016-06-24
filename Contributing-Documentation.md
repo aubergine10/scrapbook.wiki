@@ -42,6 +42,7 @@ Before you start a new batch of edits, always create a new [branch](https://git-
 git checkout master
 git fetch upstream
 git rebase upstream/master
+git push origin master
 git pull origin master
 git checkout -b my_branch_name
 ```
@@ -119,6 +120,7 @@ First, check out the branch again (this ensures it's always based on the upstrea
 git checkout master
 git fetch upstream
 git rebase upstream/master
+git push origin master
 git pull origin master
 git checkout my_branch_name
 ```
