@@ -39,10 +39,11 @@ Before you start a new batch of edits, always create a new [branch](https://git-
 ### Create branch
 
 ```
-git fetch --all --tag
-git pull upstream master
-git push origin master
-git checkout -b my_branch_name -t origin/master
+git checkout master
+git fetch upstream
+git rebase upstream/master
+git pull origin master
+git checkout -b my_branch_name
 ```
 
 > `SSH Key Audit` error? [See this](https://help.github.com/articles/error-we-re-doing-an-ssh-key-audit/).
@@ -67,8 +68,6 @@ Once you are happy with your edits, commit them to your branch:
 ```
 git add -A
 git commit -m "Summary of what changed"
-git fetch --all --tag
-git pull --rebase upstream master
 git push origin my_branch_name
 ```
 
@@ -117,10 +116,10 @@ If you need to make changes to your pull request:
 First, check out the branch again (this ensures it's always based on the upstream master):
 
 ```
-git fetch --all --tag
-git pull upstream master
-git push origin master
-git checkout my_branch_name -t origin/master
+git checkout master
+git fetch upstream
+git rebase upstream/master
+git checkout my_branch_name
 ```
 
 Then make your changes.
@@ -129,9 +128,7 @@ Finally, commit your changes:
 
 ```
 git add -A
-git commit --amend --no-edit
-git fetch --all --tag
-git pull --rebase upstream master
+git commit -m "Summary of what changed"
 git push origin my_branch_name -f
 ```
 
