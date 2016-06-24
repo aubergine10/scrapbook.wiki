@@ -78,29 +78,25 @@ In a browser, go to your fork of the ESLint repository. Above the file list, you
 
 TODO: image
 
-We use the following pattern for the PR title:
+Use the following pattern for the PR title:
 
 ```
-Docs: Summary (refs #issue)
+Docs: Summary of changes (refs #issue)
 ```
 
-The summary line _must_ start with `Docs:`, _must_ be 72 characters or less in length.
+The summary line _must_ start with `Docs:`, and _must_ be <= 72 characters.
 
 Optional: Reference an existing issue, for example `(fixes #1234)` or `(refs #5678)`.
 
 ### Validation tests
 
-Having created a pull request, automatic tests will check for some common mistakes.
+Having created a pull request, automatic tests will check for some [common mistakes]((Pull Request Troubleshooting)).
 
 Each time you [commit updates](#commit-updates) to your branch, the tests will start again automatically.
 
 Once all the tests are passing, you'll see something like this:
 
 ![PR Tests Pass](pr-test-pass.png)
-
-**Any problems?**
-
-If you run in to problems, see [Pull Request Troubleshooting](Pull Request Troubleshooting).
 
 ### Review process
 
