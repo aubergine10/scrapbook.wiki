@@ -48,7 +48,9 @@ git checkout -b your_new_branch_name
 
 ### Style guide
 
-Now you can add or edit documents which are written in [GitHub Flavoured Markdown](https://guides.github.com/features/mastering-markdown/) (GFM). If you haven't already done so, review the style guides:
+Now you can add or edit documents, which are written in [GitHub Flavoured Markdown](https://guides.github.com/features/mastering-markdown/) (GFM).
+
+If you haven't already done so, review the style guides:
 
 * [Markdown Style Guide](Markdown Style Guide) - linting rules we apply to GFM
 * [Rule Style Guide](Rule Style Guide) - additional guidance for rule documentation
