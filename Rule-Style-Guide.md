@@ -136,14 +136,14 @@ Using words like `behavior` and `modifier` make following documentation easier t
 Describe options in a nested bullet list, for example (links truncated for sake of clarity):
 
 ```
-* **level:**
+* __level:__
     * **`"off"`** _(default)_ - ignore violations
     * `"warn"` - violations generate warnings
     * `"error"` - violations generate errors (exit code 1)
-* **behavior:**
+* __behavior:__
     * [**`"foo"`**](#) _(default)_ - foo summary
     * `"bar"` - bar summary
-* **modifier:** _applicable to `"foo"` behavior_
+* __modifier:__ _applicable to `"foo"` behavior_
     * [`"baz"`](#) - if **`bool`** _(default)_ then ...; if ...
     * [`"qux"`](#):
         * `"value"` _(default)_ - summary
