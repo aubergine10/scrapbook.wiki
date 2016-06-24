@@ -6,6 +6,8 @@
 
 This guide covers generic formatting guidelines which apply to all markdown-based documentation in the ESLint project.
 
+If you get [build errors](Pull-Request-Troubleshooting#documentation-only-prs) when contributing documentation, it's likely causes by the rules listed below.
+
 For details of additional style guides, for example additional requirements when editing Rule documentation, see our [Contributing: Documentation](Contributing Documentation \(DRAFT\)#style-guide) guide.
 
 ## Markdown Format
