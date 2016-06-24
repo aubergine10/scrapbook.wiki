@@ -79,52 +79,15 @@ Optional: Reference an existing issue, for example `(fixes #1234)` or `(refs #56
 
 Having created a pull request, automatic tests will check for some common mistakes.
 
-> The problem blocks below could be moved to separate page to aid linking and reduce clutter in this doc.
-
-**Problem: Commit Message**
-
-You'll see something like this:
-
-![Commit Message Error](pr-commit-message.png)
-
-> **Important:** Documentation-only update summaries _must_ start with `Docs:` (_not_ "Fix:" or "Update:"). 
-
-You can fix this via your web browser - click on the "Commits" tab at the top of your pull request:
-
-![PR tabs](pr-tabs.png)
-
-Then edit either the title or description as necessary.
-
-**Problem: jQuery Foundation CLA**
-
-You will see something like this:
-
-![PR jQuery CLA](pr-jquery-cla.png)
-
-Assuming you signed the CLA, the most likely problem will be a mismatch between the name/email you signed with and those associated with your GitHub account. Follow the links in the error message for instructions on how to resolve the issue.
-
-**Problem: Continuous Integration**
-
-You will see something like this:
-
-![PR Tests Fail](pr-test-fail.png)
-
-In almost every case this will be due to markdown formatting:
-
-* In the AppVeyor panel, click the "Details" link on the left
-* Scroll to the bottom of the resulting page and look for "Validating Markdown Files", an example is shown below:
-
-![Markdown Error Example](markdown-error-example.png)
-
-You can reference the error ID (e.g. `MD031`) in our [Markdown Style Guide](Markdown Style Guide) to find out what changes to make.
-
-**Restarting tests**
-
 Each time you [commit updates](#commit-updates) to your branch, the tests will start again automatically.
 
 Once all the tests are passing, you'll see something like this:
 
 ![PR Tests Pass](pr-test-pass.png)
+
+**Any problems?**
+
+If you run in to problems, see [Pull Request Troubleshooting](Pull Request Troubleshooting).
 
 ### Review process
 
