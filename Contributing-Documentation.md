@@ -17,8 +17,8 @@ If you haven't already done so:
 
 * Sign the online [Contributor License Agreement](https://contribute.jquery.org/cla) (CLA) with your name and email
 * [Fork](https://guides.github.com/activities/forking/) the [`eslint/eslint`](https://github.com/eslint/eslint) repository
-* Clone the repository to your local machine (easiest way to do this is with [Git Desktop](https://desktop.github.com/))
-* Ensure your git [name](https://help.github.com/articles/setting-your-username-in-git/) and [email](https://help.github.com/articles/setting-your-email-in-git/) are the same as those used to sign the CLA
+* Clone the repository to your local machine (easiest way is with [Git Desktop](https://desktop.github.com/))
+* Ensure your git [name](https://help.github.com/articles/setting-your-username-in-git/) and [email](https://help.github.com/articles/setting-your-email-in-git/) match those used to sign the CLA
 
 If you're _not using Git Desktop_, you'll need to set up the remote upstream. Go to the command prompt and navigate to the folder where your `eslint` clone is, then enter the following command:
 
@@ -44,18 +44,18 @@ git pull --rebase upstream master
 git checkout -b your_new_branch_name
 ```
 
-> If you get an `SSH Key Audit` error, follow [these instructions](https://help.github.com/articles/error-we-re-doing-an-ssh-key-audit/).
+> `SSH Key Audit` error? [See this](https://help.github.com/articles/error-we-re-doing-an-ssh-key-audit/).
 
 ### Style guide
 
-You are now ready to start editing the documents, which are all based on [GFM](https://guides.github.com/features/mastering-markdown/). If you haven't already done so, review the style guides:
+Now you can add or edit documents which are written in [GitHub Flavoured Markdown](https://guides.github.com/features/mastering-markdown/) (GFM). If you haven't already done so, review the style guides:
 
 * [Markdown Style Guide](Markdown Style Guide) - linting rules we apply to GFM
 * [Rule Style Guide](Rule Style Guide) - additional guidance for rule documentation
 
 Because we have a review process (Step 3), keep your edits focussed, ideally on a single file. This will make it easier to do perform additional changes that may arise during the review process.
 
-If you are editing multiple files, for example to apply consistent text patterns, limit edits to at most 8 files per branch.
+If you are editing multiple files, for example to apply consistent text patterns, limit edits to at most 8 files per branch. The smaller the batch, the easier the review process.
 
 ### Commit changes
 
