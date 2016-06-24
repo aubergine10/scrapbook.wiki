@@ -15,13 +15,22 @@ TODO: Intro text
 
 If you haven't already done so:
 
-* Set up your [development environment](http://eslint.org/docs/developer-guide/development-environment)
-* Sign the online [Contributor License Agreement](https://contribute.jquery.org/cla) with your name and email
-* Ensure your git [name](https://help.github.com/articles/setting-your-username-in-git/) and [email](https://help.github.com/articles/setting-your-email-in-git/) match that of the CLA
-* Add the remote upstream:
-    * At command prompt, go to your local folder that contains the git clone of the `eslint` repository
-    * Enter `git remote -v` and press Return
-    * If you don't see any items that start with `upstream`, enter the following command: `git remote add upstream git@github.com:eslint/eslint.git`, then press Return
+* Sign the online [Contributor License Agreement](https://contribute.jquery.org/cla) (CLA) with your name and email
+* [Fork](https://guides.github.com/activities/forking/) the [`eslint/eslint`](https://github.com/eslint/eslint) repository
+* Clone the repository to your local machine (easiest way to do this is with [Git Desktop](https://desktop.github.com/))
+* Ensure your git [name](https://help.github.com/articles/setting-your-username-in-git/) and [email](https://help.github.com/articles/setting-your-email-in-git/) are the same as those used to sign the CLA
+
+If you're _not using Git Desktop_, you'll need to set up the remote upstream. Go to the command prompt and navigate to the folder where your `eslint` clone is, then enter the following command:
+
+```
+git remote -v
+```
+
+If you _don't_ see anything starting with `upstream`, enter the following command:
+
+```
+git remote add upstream git@github.com:eslint/eslint.git
+```
 
 ## Step 2: Editing
 
