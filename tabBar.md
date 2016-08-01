@@ -6,7 +6,7 @@ A `tabBar` is a container, similar to a flow, in which one or more [`tab`](tab) 
 
 ## Examples
 
-### Tabbed panel example
+### Tabbed panel
 
 To create a tabbed panel, the `tabBar` must specify a container target (usually a frame or flow), and each `tab` button must specify which content should go in the container when selected.
 
@@ -31,7 +31,7 @@ FUI( '#content2', [[
 
 In the example above, `#tab1` is selected by default, causing the `#content1` flow to appear in `#container`. If the user clicks `#tab2` (or it's selected programmatically) then `#content1` will be removed and `#content2` will take its place. 
 
-### Toggle buttons example
+### Toggle buttons
 
 If no container is specified for the `tabBar`, the `tab` buttons within it will act like radio buttons.
 
