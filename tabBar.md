@@ -11,6 +11,7 @@ A `tabBar` is a container, similar to a flow, in which one or more [`tab`](tab) 
 > Where:
 > * `#id` (optional) - the id of the tab bar
 > * `>#idContainer` (conditional) - `#id` of tab content _container_
+>   * ...only required if you're defining a tabbed panel
 > * `.style` (optional) - style sheet name
 
 ### `tab`
@@ -20,16 +21,12 @@ A `tabBar` is a container, similar to a flow, in which one or more [`tab`](tab) 
 > Where:
 > * `#id` (optional) - button id
 > * `>#idContent` (conditional) - `#id` of tab content FUI
-> * `'caption'` (conditional) - button text
-> * `@icon` (conditional) - button icon
+>   * ...only required if you're defining a tabbed panel
+> * Use either `'caption'` or `@icon`; if both specified, `@icon` will be used:
+>   * `'caption'` (conditional) - button text
+>   * `@icon` (conditional) - button icon
 > * `=true` (optional) - default tab
 > * `.style` (optional) - style sheet name
-
-Notes:
-
-* `>#idContent` is only required if you're defining a tabbed panel (it's not needed for toggle buttons)
-* Use either `'caption'` or `@icon`, not both (if both specified, only `@icon` will be used)
-* If `=true` is specified on more than one button, only the last button to specify it will be selected
 
 ## Examples
 
