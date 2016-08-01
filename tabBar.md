@@ -1,8 +1,10 @@
 ## Overview
 
-A `tabBar` is a container, similar to a flow, in which one or more [`tab`](tab) buttons can be placed; only one `tab` button can be selected at a time.
+Create tabbed panels or toggle button bars.
 
 ## Syntax
+
+A `tabBar` is a container, similar to a flow, in which one or more [`tab`](tab) buttons can be placed; only one `tab` button can be selected at a time.
 
 ### `tabBar`
 
