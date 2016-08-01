@@ -9,8 +9,8 @@ A `tabBar` is a container, similar to a flow, in which one or more [`tab`](tab) 
 > **`tabBar #id >#idContainer .style`**  
 >  
 > Where:
-> * `#id` (optional) - the id of the tab bar
-> * `>#idContainer` (conditional) - `#id` of tab content _container_
+> * `#id` (optional) - tab bar id
+> * `>#idContainer` (conditional) - `#id` of target _container_
 >   * ...only required if you're defining a tabbed panel
 > * `.style` (optional) - style sheet name
 
@@ -20,9 +20,9 @@ A `tabBar` is a container, similar to a flow, in which one or more [`tab`](tab) 
 >  
 > Where:
 > * `#id` (optional) - button id
-> * `>#idContent` (conditional) - `#id` of tab content FUI
+> * `>#idContent` (conditional) - `#id` of target _content_
 >   * ...only required if you're defining a tabbed panel
-> * Use either `'caption'` or `@icon`; if both specified, `@icon` will be used:
+> * `@icon` takes precedence over `'caption'`:
 >   * `'caption'` (conditional) - button text
 >   * `@icon` (conditional) - button icon
 > * `=true` (optional) - default tab
