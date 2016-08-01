@@ -2,31 +2,32 @@
 
 FUI simplifies creating, updating and interacting with user interfaces in Factorio. To do this, it uses the following concepts:
 
-* [FUI](FUI) - a HAML-inspired markup language
+* [FUI](FUI) - a HAML-inspired GUI markup language
   * Simplifies UI design
   * Extensible component library (see below)
 * [FSS](FSS) - like CSS, but for FUI
 * [fQuery](fQuery) - like jQuery, but for FUI
 
-## UI Compoenents
+## UI Components
+
+Note: See [Component Syntax] for a summary of syntax options.
 
 Layout:
 
-* [window](window)
-* [panel](panel)
-* [flow](flow)
-* [tabBar](tabBar)
-  * [tabs](tabs)
+* [`window`](window) - (TODO)
+* [`frame`](frame) - layout container with caption
+* [`flow`](flow) - layout container
+* [`tabBar`](tabBar) and [`tabs`](tabs)
 
 Content:
 
-* [label](label)
-* [image](image)
-* [progress](progress)
+* [`label`](label) - text label
+* [`image`](image) - image
+* [`progress`](progress) - progress bar
 
 Inputs:
 
-* [check](check)
-* [radio](radio)
-* [textbox](textbox)
-* [button](button)
+* [`check`](check) - check box
+* [`radio`](radio) - radio button
+* [`textbox`](textbox) - text input
+* [`button`](button) - button (with text or icon)
