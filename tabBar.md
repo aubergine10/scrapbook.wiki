@@ -4,6 +4,24 @@ A `tabBar` is a container, similar to a flow, in which one or more [`tab`](tab) 
 
 ## Syntax
 
+`tabBar`
+
+> **`tabBar #id >#idContainer .style`**  
+>  
+> Where:
+> * `#id` (optional) - the id of the tab bar
+> * `>#idContainer` (conditional) - `#id` of tab content _container_
+> * `.style` (optional) - style sheet name
+
+`tab`
+
+> **`tab #id >#idContent .style`**  
+>  
+> Where:
+> * `#id` (optional) - the id of the tab button
+> * `>#idContent` (conditional) - `#id` of tab content FUI
+> * `.style` (optional) - style sheet name
+
 ## Examples
 
 ### Tabbed panel
