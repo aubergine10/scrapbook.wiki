@@ -17,7 +17,7 @@ Layout:
 * [`window`](window) - (TODO)
 * [`frame`](frame) - layout container with caption
 * [`flow`](flow) - layout container
-* [`tabBar`](tabBar) and [`tabs`](tabs)
+* [`tabBar`](tabBar) & [`tab`](tabBar#tab) - tabbed panels or radio buttons
 
 Content:
 
