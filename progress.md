@@ -18,29 +18,42 @@ Display a progress bar, with optional captions.
 ### Basic progress bar, 50%
 
 ```lua
-FUI( '#example1', [[
+Design '#example1' [[
   progress #prog1 =0.5
-]] )
+]]
 ```
 
 ### Show percentage as text
 
 ```lua
-FUI( '#example2', [[
+Design '#example2' [[
   progress #prog1 =0.25 percentage
-]] )
+]]
 ```
 
 ### Add a caption
 
 ```lua
-FUI( '#example3', [[
+Design '#example3' [[
   progress #prog1 =0.25 'Workload:'
-]] )
+]]
 ```
 
 ### Change bar color
 
 ```lua
-uhm...?
+Styles {
+  [ 'progress.custom' ] {
+    spectrum = [[
+      < 0.2: #f00,
+      < 0.5: #FFB45C,
+      < 1.0: #DAFF52,
+      = 1.0: #0f0,
+    ]]
+  }
+}
+
+Design '#example4' [[
+  progress #prog1 =0.75 .custom
+]]
 ```
