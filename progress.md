@@ -80,7 +80,7 @@ dlg.content.append '#example4'
 -- single value
 Update dlg '#prog1 =1.00'
 
--- old school
+-- old school (but faster)
 dlg.content['#prog2'].value = 0.66
 
 -- multiple values
