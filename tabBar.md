@@ -46,12 +46,12 @@ Design '#example1' [[
 
 Design '#content1' [[
   flow #content1
-    label 'example content for tab 1`
+    label 'example content for tab 1'
 ]]
 
 Design '#content2' [[
   flow #content2
-    label 'example content for tab 2`
+    label 'example content for tab 2'
 ]]
 ```
 
