@@ -18,7 +18,7 @@ Display a progress bar, with optional captions.
 ### Basic progress bar, 10%
 
 ```lua
-Design '#example1' [[
+Design '@example1' [[
   progress #prog1 =0.10
 ]]
 
@@ -28,7 +28,7 @@ local dlg = Dialog 'Progress: 10%' '#example1'
 ### Show percentage as text
 
 ```lua
-Design '#example2' [[
+Design '@example2' [[
   progress #prog2 =0.20 percentage
 ]]
 
@@ -39,7 +39,7 @@ dlg.content.append '#example2'
 ### Add a caption
 
 ```lua
-Design '#example3' [[
+Design '@example3' [[
   progress #prog3 =0.30 'Workload:'
 ]]
 
@@ -63,7 +63,7 @@ Style {
 }
 
 -- in control.lua
-Design '#example4' [[
+Design '@example4' [[
   progress #low  =0.10 .redToGreen
   progress #med  =0.40 .redToGreen
   progress #high =0.90 .redToGreen
