@@ -36,17 +36,17 @@ FSS{
   [ 'label' ] = {
     color = '#0f0' -- green
   },
-  [ '#lab4' ] = {
+  [ '#blue' ] = {
     color = '#00f', -- blue
     font  = 'default-small' -- 12pt
   },
 }
 
 FUI( '#example2', [[
-  label #lab1 'My styles make me large, bold and red!' .largeBold.red
-  label #lab2 'My style makes red!' .red
-  label #lab3 'Labels are green by default!'
-  label #lab4 'My id makes me small and blue!'
-  label #lab5 'I am uniquely black!' color=#000
+  label 'My styles make me large, bold and red!' .largeBold.red
+  label 'My style makes red!' .red
+  label 'Labels are green by default!'
+  label #blue 'My id makes me small and blue!'
+  label 'I am uniquely black!' color=#000
 ]] )
 ```
