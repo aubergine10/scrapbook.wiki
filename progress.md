@@ -50,7 +50,7 @@ dlg.content.append '#example3'
 ### Change bar color
 
 ```lua
--- in your style.lua prototype
+-- style.lua
 Style {
   [ 'progress.redToGreen' ] {
     spectrum = [[
@@ -62,7 +62,7 @@ Style {
   }
 }
 
--- in control.lua
+-- control.lua
 Design '@example4' [[
   progress #low  =0.10 .redToGreen
   progress #med  =0.40 .redToGreen
