@@ -43,9 +43,9 @@ FSS{
 }
 
 FUI( '#example2', [[
-  label #lab1 'large, bold, red' .largeBold.red
-  label #lab2 'normal, red' .red
-  label #lab3 'normal, green'
-  label #lab4 'small, blue'
+  label #lab1 'I am large, bold and red!' .largeBold.red
+  label #lab2 'I am red!' .red
+  label #lab3 'I am green!'
+  label #lab4 'I am small and blue!'
 ]] )
 ```
