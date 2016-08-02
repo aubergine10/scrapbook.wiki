@@ -27,7 +27,7 @@ The label font and color can be set using [FSS](FSS), for example:
 
 ```lua
 -- styles.lua
-Styles {
+Style {
   [ 'label.largeBold' ] = { font   = 'default-large-bold' };
   [ 'label.red'       ] = { color  = '#f00' };
   [ 'label.both'      ] = { import = {'label.largeBold','label.red'} };
