@@ -30,7 +30,7 @@ FSS{
   [ '.largeBold' ] = {
     font  = 'default-large-bold' -- 18pt, bold
   },
-  [ '.red' ] = {
+  [ 'label.red' ] = {
     color = '#f00' -- red
   },
   [ 'label' ] = {
