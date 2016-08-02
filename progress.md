@@ -43,7 +43,7 @@ Design '#example3' [[
 
 ```lua
 Styles {
-  [ 'progress.custom' ] {
+  [ 'progress.redToGreen' ] {
     spectrum = [[
       < 0.2: #f00,
       < 0.5: #FFB45C,
@@ -54,6 +54,6 @@ Styles {
 }
 
 Design '#example4' [[
-  progress #prog4 =0.75 .custom
+  progress #prog4 =0.75 .redToGreen
 ]]
 ```
