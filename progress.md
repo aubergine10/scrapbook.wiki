@@ -22,7 +22,7 @@ Design '@example1' [[
   progress #prog1 =0.10
 ]]
 
-local dlg = Dialog 'Progress: 10%' '#example1'
+local dlg = Dialog 'Progress: 10%' '@example1'
 ```
 
 ### Show percentage as text
@@ -33,7 +33,7 @@ Design '@example2' [[
 ]]
 
 dlg.caption 'Progress: 20%'
-dlg.content.append '#example2'
+dlg.content.append '@example2'
 ```
 
 ### Add a caption
@@ -44,7 +44,7 @@ Design '@example3' [[
 ]]
 
 dlg.caption 'Progress: 30%'
-dlg.content.append '#example3'
+dlg.content.append '@example3'
 ```
 
 ### Change bar color
@@ -71,7 +71,7 @@ Design '@example4' [[
 ]]
 
 dlg.caption 'Progress: 100%'
-dlg.content.append '#example4'
+dlg.content.append '@example4'
 ```
 
 ### Updating values
