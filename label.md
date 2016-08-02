@@ -43,9 +43,10 @@ FSS{
 }
 
 FUI( '#example2', [[
-  label #lab1 'I am large, bold and red!' .largeBold.red
-  label #lab2 'I am red!' .red
-  label #lab3 'I am green!'
-  label #lab4 'I am small and blue!'
+  label #lab1 'My styles make me large, bold and red!' .largeBold.red
+  label #lab2 'My style makes red!' .red
+  label #lab3 'Labels are green by default!'
+  label #lab4 'My id makes me small and blue!'
+  label #lab5 'I am uniquely black!' color=#000
 ]] )
 ```
