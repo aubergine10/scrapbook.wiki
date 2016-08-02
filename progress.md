@@ -15,34 +15,43 @@ Display a progress bar, with optional captions.
 
 ## Examples
 
-### Basic progress bar, 50%
+### Basic progress bar, 10%
 
 ```lua
 Design '#example1' [[
-  progress #prog1 =0.5
+  progress #prog1 =0.10
 ]]
+
+local dlg = Dialog 'Progress: 10%' '#example1'
 ```
 
 ### Show percentage as text
 
 ```lua
 Design '#example2' [[
-  progress #prog2 =0.25 percentage
+  progress #prog2 =0.20 percentage
 ]]
+
+dlg.caption 'Progress: 20%'
+dlg.content.append '#example2'
 ```
 
 ### Add a caption
 
 ```lua
 Design '#example3' [[
-  progress #prog3 =0.25 'Workload:'
+  progress #prog3 =0.30 'Workload:'
 ]]
+
+dlg.caption 'Progress: 30%'
+dlg.content.append '#example3'
 ```
 
 ### Change bar color
 
 ```lua
-Styles {
+-- in your style.lua prototype
+Style {
   [ 'progress.redToGreen' ] {
     spectrum = [[
       < 0.2: #f00,
@@ -53,7 +62,26 @@ Styles {
   }
 }
 
+-- in control.lua
 Design '#example4' [[
-  progress #prog4 =0.75 .redToGreen
+  progress #low  =0.10 .redToGreen
+  progress #med  =0.40 .redToGreen
+  progress #high =0.90 .redToGreen
+  progress #full =1.00 .redToGreen
 ]]
+
+dlg.caption 'Progress: 100%'
+dlg.content.append '#example4'
+```
+
+### Updating values
+
+```lua
+Update '#prog1 =1.00'
+Update '#prog2 =0.66'
+Update '#prog3 =0.33'
+Update '#low   =0.00'
+Upadte '#med   =0.33'
+Update '#high  =0.66'
+Update '#full  =1.00'
 ```
