@@ -16,7 +16,7 @@ Display a text label.
 ### Default font/color
 
 ```lua
-Design '#example1' [[
+Design '@example1' [[
   label #myLabel 'hello world'
 ]]
 ```
@@ -26,13 +26,15 @@ Design '#example1' [[
 The label font and color can be set using [FSS](FSS), for example:
 
 ```lua
+-- styles.lua
 Styles {
   [ 'label.largeBold' ] = { font   = 'default-large-bold' };
   [ 'label.red'       ] = { color  = '#f00' };
   [ 'label.both'      ] = { import = {'label.largeBold','label.red'} };
 } 
 
-Design '#example2' [[
+-- control.lua
+Design '@example2' [[
   label 'My styles make me large and bold!' .largeBold
   label 'My style makes red!' .red
   label 'I am large, bold and red!' .both
