@@ -27,7 +27,7 @@ Design '#example1' [[
 
 ```lua
 Design '#example2' [[
-  progress #prog1 =0.25 percentage
+  progress #prog2 =0.25 percentage
 ]]
 ```
 
@@ -35,7 +35,7 @@ Design '#example2' [[
 
 ```lua
 Design '#example3' [[
-  progress #prog1 =0.25 'Workload:'
+  progress #prog3 =0.25 'Workload:'
 ]]
 ```
 
@@ -54,6 +54,6 @@ Styles {
 }
 
 Design '#example4' [[
-  progress #prog1 =0.75 .custom
+  progress #prog4 =0.75 .custom
 ]]
 ```
