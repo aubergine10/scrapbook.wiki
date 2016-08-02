@@ -1,6 +1,6 @@
 ## Overview
 
-Create tabbed panels or toggle button bars.
+Create tabbed panels or radio button bars.
 
 ## Syntax
 
@@ -57,7 +57,7 @@ Design '#content2' [[
 
 In the example above, `#tab1` is selected by default, causing the `#content1` flow to appear in `#container`. If the user clicks `#tab2` (or it's selected programmatically) then `#content1` will be removed and `#content2` will take its place. 
 
-### Toggle buttons
+### Radio buttons
 
 If no container is specified for the `tabBar`, the `tab` buttons within it will act like radio buttons.
 
