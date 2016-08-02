@@ -26,7 +26,7 @@ FUI( '#example1', [[
 The label font and color can be set using [FSS](FSS), for example:
 
 ```lua
-FSS{
+FSS {
   [ '.largeBold' ] = {
     font  = 'default-large-bold' -- 18pt, bold
   },
