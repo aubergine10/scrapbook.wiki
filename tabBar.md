@@ -24,9 +24,9 @@ A `tabBar` is a container, similar to a flow, in which one or more [`tab`](tab) 
 > * `#id` (optional) - button id
 > * `>#idContent` (conditional) - `#id` of target _content_
 >   * ...only required if you're defining a tabbed panel
-> * `@icon` takes precedence over `'caption'`:
+> * `!icon` takes precedence over `'caption'`:
 >   * `'caption'` (conditional) - button text
->   * `@icon` (conditional) - button icon
+>   * `!icon` (conditional) - button icon
 > * `=true` (optional) - default tab
 > * `.style` (optional) - style sheet name
 
@@ -37,19 +37,19 @@ A `tabBar` is a container, similar to a flow, in which one or more [`tab`](tab) 
 To create a tabbed panel, the `tabBar` must specify a container target (usually a frame or flow), and each `tab` button must specify which content should go in the container when selected.
 
 ```lua
-Design '#example1' [[
+Design '@example1' [[
   tabBar #tabs >#container
-    tab #tab1 'first'  >#content1 =true
-    tab #tab2 'second' >#content2
+    tab #tab1 'first'  @content1 =true
+    tab #tab2 'second' @content2
   frame #container vertical
 ]]
 
-Design '#content1' [[
+Design '@content1' [[
   flow #content1
     label 'example content for tab 1'
 ]]
 
-Design '#content2' [[
+Design '@content2' [[
   flow #content2
     label 'example content for tab 2'
 ]]
@@ -62,7 +62,7 @@ In the example above, `#tab1` is selected by default, causing the `#content1` fl
 If no container is specified for the `tabBar`, the `tab` buttons within it will act like radio buttons.
 
 ```lua
-Design '#example2' [[
+Design '@example2' [[
   tabBar #radioBar
     tab #btn1 'first' =true
     tab #btn2 'second'
