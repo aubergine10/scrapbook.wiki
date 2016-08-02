@@ -77,11 +77,18 @@ dlg.content.append '#example4'
 ### Updating values
 
 ```lua
-Update '#prog1 =1.00'
-Update '#prog2 =0.66'
-Update '#prog3 =0.33'
-Update '#low   =0.00'
-Upadte '#med   =0.33'
-Update '#high  =0.66'
-Update '#full  =1.00'
+-- single value
+Update dlg '#prog1 =1.00'
+
+-- old school
+dlg.content['#prog2'].value = 0.66
+
+-- multiple values
+Update dlg [[
+  #prog3 =0.33
+  #low   =0.00
+  #med   =0.33
+  #high  =0.66
+  #full  =1.00
+]]
 ```
