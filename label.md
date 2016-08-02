@@ -16,7 +16,7 @@ Display a text label.
 ### Default font/color
 
 ```lua
-FUI( 'example1', [[
+FUI( '#example1', [[
   label #myLabel 'hello world'
 ]] )
 ```
@@ -31,17 +31,21 @@ FSS{
     font  = 'default-large-bold' -- 18pt, bold
   },
   [ '.red' ] = {
-    color = '#f00'
+    color = '#f00' -- red
   },
-  [ '.blueSmall' ] = {
-    color = '#00f',
+  [ 'label' ] = {
+    color = '#0f0' -- green
+  },
+  [ '#lab4' ] = {
+    color = '#00f', -- blue
     font  = 'default-small' -- 12pt
   },
 }
 
-FUI( 'example2', [[
+FUI( '#example2', [[
   label #lab1 'large, bold, red' .largeBold.red
-  label #lab2 'normal, red'      .red
-  label #lab3 'small, blue'      .blueSmall
+  label #lab2 'normal, red' .red
+  label #lab3 'normal, green'
+  label #lab4 'small, blue'
 ]] )
 ```
