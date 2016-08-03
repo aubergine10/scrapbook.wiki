@@ -2,9 +2,25 @@
 
 ## Tokens
 
+### Design ID
+
+The ID of a Design, sometimes used to import a design in to a component within another design.
+
+Syntax: `@designId`
+
+Example:
+
+```lua
+Design `@yourDesignID` [[
+  ... component definitions ...
+]]
+```
+
+For an example of the design ID being used to import designs in to existing components, see the [tabs](tabBar) component documentation.
+
 ### Name
 
-Optional [.name](http://lua-api.factorio.com/latest/LuaGuiElement.html#LuaGuiElement.name) of a GUI component.
+Optional [`.name`](http://lua-api.factorio.com/latest/LuaGuiElement.html#LuaGuiElement.name) of a component.
 
 Syntax: `#someUniqueName`
 
@@ -24,7 +40,7 @@ If not specified, an auto-generated name based on the _FUI_ component type (_not
 
 ### Caption
 
-Optional [.caption](http://lua-api.factorio.com/latest/LuaGuiElement.html#LuaGuiElement.caption) (localisation key) of a component.
+Optional [`.caption`](http://lua-api.factorio.com/latest/LuaGuiElement.html#LuaGuiElement.caption) (localisation key) of a component.
 
 Syntax: `'your.locale-key'`
 
@@ -128,13 +144,22 @@ myLabel.caption = { '', 9000 }
 myLabel.caption[2] = 9001 --> it's over 9000!
 ```
 
-### Icon
+### Sprite
 
-Icon (image) to display on a component.
+Optional [`.sprite`](http://lua-api.factorio.com/latest/LuaGuiElement.html#LuaGuiElement.sprite) of a component.
 
-Syntax: `!icon`
+Syntax: `!spritePath`
 
-### `@idImport`
+> Note: Rather than have a dedicated `sprite-button` element, FUI has a generic `button` component. If you specify a sprite, a `sprite-button` element is used, otherwise it a `button` element is used. In addition, FUI sometimes emulates sprite functionality with a style sheet; for example it might use a `frame` with a specific background image rather than a `sprite-button`.
+
+Example:
+
+```lua
+-- Note: Don't put quotes around the sprite path
+Design '@demo' [[
+  button #myUniqueName123 !item/iron-plate
+]]
+```
 
 ### `>#id(s)`
 
