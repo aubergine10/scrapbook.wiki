@@ -14,7 +14,7 @@ Example:
 
 ```lua
 Design '@demo' [[
-  button #myUniqueLabel
+  button #myUniqueName123
 ]]
 ```
 
