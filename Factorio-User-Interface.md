@@ -10,7 +10,7 @@ FUI simplifies creating, updating and interacting with user interfaces in Factor
 
 ## UI Components
 
-Note: See [Component Syntax] for a summary of syntax options.
+Note: See [Component Syntax](Component Syntax) for a summary of syntax options.
 
 Layout:
 
