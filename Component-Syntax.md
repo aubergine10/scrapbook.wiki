@@ -22,7 +22,7 @@ Syntax: `'caption'`
 
 For example, let's set a basic locale caption for a label component:
 
-```
+```lua
 -- label definition in control.lua or gui.lua
 Design '@demo' [[
   label #myUniqueID 'gui.tasks-complete'
@@ -31,14 +31,14 @@ Design '@demo' [[
 
 The `LocalisedString` table for the label will be `{ 'gui.tasks-complete' }`. Next, you'll need to specify the text for that locale string in your locale files, for example:
 
-```
+```lua
 -- in your locale file (eg: yourModFolder/locale/en/en.cfg)
 gui.tasks-complete=Some tasks completed
 ```
 
 But what if you want to tell the user how many tasks have actually been completed? To do that, start by adding parameter markers in the locale file (see [`LocalisedString` docs](http://lua-api.factorio.com/latest/Concepts.html#LocalisedString) for more info):
 
-```
+```lua
 -- in your locale file (eg: yourModFolder/locale/en/en.cfg)
 gui.tasks-complete=__1__ of __2__ tasks completed
 ```
