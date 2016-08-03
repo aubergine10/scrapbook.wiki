@@ -16,7 +16,7 @@ Syntax: `#id`
 
 Caption (localisation key) of a component.
 
-Syntax: `'caption'`
+Syntax: `'your.locale-key'`
 
 > Note: Factorio GUI components use a [`LocalisedString` table](http://lua-api.factorio.com/latest/Concepts.html#LocalisedString), rather than a string. To keep FUI markup as simple as possible, the caption token only defines the first element of the table - the locale key. If required, you can directly access the `LocalisedString` table (see below for details) to use the additional features.
 
