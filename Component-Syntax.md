@@ -14,63 +14,108 @@ Syntax: `#id`
 
 ### Caption
 
-Caption (localisation string) of a component.
+Caption (localisation key) of a component.
 
 Syntax: `'caption'`
 
-> Note: Factorio GUI components always require a [`LocalisedString` table](http://lua-api.factorio.com/latest/Concepts.html#LocalisedString) for on-screen text. To keep FUI markup as simple as possible, the caption token only defines the first element of the table - the locale string. If required, you can directly access the `LocalisedString` table (see below for details) to access additional features.
+> Note: Factorio GUI components use a [`LocalisedString` table](http://lua-api.factorio.com/latest/Concepts.html#LocalisedString), rather than a string. To keep FUI markup as simple as possible, the caption token only defines the first element of the table - the locale key. If required, you can directly access the `LocalisedString` table (see below for details) to use the additional features.
 
-For example, let's set a basic locale caption for a label component:
+**Basic localised text**
+
+For example, let's set a basic locale key for a label component:
 
 ```lua
--- label definition in control.lua or gui.lua
+-- control.lua or gui.lua
+
 Design '@demo' [[
-  label #myUniqueID 'gui.tasks-complete'
+  label #myUniqueID 'gui.some-tasks-complete'
 ]]
+-- LocalisedString table is: { 'gui.some-tasks-complete' }
 ```
 
-The `LocalisedString` table for the label will be `{ 'gui.tasks-complete' }`. Next, you'll need to specify the text for that locale string in your locale files, for example:
+At this point, if the label is shown on-screen, the user will see "gui.some-tasks-complete" locale key ...because we've not defined the localisations yet. Let's fix that:
 
 ```lua
--- in your locale file (eg: yourModFolder/locale/en/en.cfg)
-gui.tasks-complete=Some tasks completed
+-- locale file (eg: yourModFolder/locale/en/en.cfg)
+gui.some-tasks-complete=Some tasks completed
 ```
 
-But what if you want to tell the user how many tasks have actually been completed? To do that, start by adding parameter markers in the locale file (see [`LocalisedString` docs](http://lua-api.factorio.com/latest/Concepts.html#LocalisedString) for more info):
+**Changing the locale key**
+
+You can set the labels' locale key at any time. Here's the easiest way:
 
 ```lua
--- in your locale file (eg: yourModFolder/locale/en/en.cfg)
-gui.tasks-complete=__1__ of __2__ tasks completed
+-- conrol.lua or gui.lua
+
+Update '@demo' '#myUniqueId =gui.tasks-complete'
+-- LocalisedString table is: { 'gui.tasks-complete' }
 ```
 
-To set the values of the parameters, you'll need a direct reference to the label's `caption` table:
+We'd better add a translation for that key:
 
 ```lua
+-- locale file (eg: yourModFolder/locale/en/en.cfg)
+gui.some-tasks-complete=Some tasks completed
+gui.tasks-complete=Tasks complete!
+```
+
+**Direct access to the `LocalisedString` table**
+
+For more advanced operations, you'll need direct access to the table:
+
+```lua
+-- control.lua or gui.lua
+
 -- get reference to your label object
-local myLabel = (Update '@demo')['myUniqueID']
+local myLabel = Update '@demo' ['#myUniqueID']
 
 -- the current caption is:
 myLabel.caption --> { 'gui.tasks-complete' }
 ```
 
-Now you can set the required parameters:
+**Localised text with parameters**
+
+Let's make the `gui.some-tasks-complete` locale translation more useful:
 
 ```lua
--- in the caption table:
--- * index 1 is the locale string ('gui.tasks-complete')
--- * so, index 2 is parameter 1, index 3 is parameter 2, etc.
+-- locale file (eg: yourModFolder/locale/en/en.cfg)
+gui.some-tasks-complete=__1__ of __2__ tasks completed
+--                        ↑        ↑
+--                        parameters
+```
 
+The values for those parameters are defined in the `LocalisedString` table...
+
+```lua
+-- In the LocalisedString table:
+-- * index 1 is the locale key (currently 'gui.tasks-complete')
+-- * index 2 is parameter 1
+-- * index 3 is parameter 2
+-- * etc...
+
+caption[1] = 'gui.some-tasks-complete' -- locale key
 caption[2] = 3 --> parameter __1__
 caption[3] = 5 --> parameter __2__
 
--- caption object is now: { 'gui.tasks-complete', 3, 5 }
+-- LocalisedString table is: { 'gui.tasks-complete', 3, 5 }
 -- your label will display: '3 of 5 tasks completed'
 ```
 
-But what if you want to just display some static, un-localised text? Simply set the caption table with an empty string as its first value:
+You can update the parameters whenever necessary and the label will update accordingly.
+
+**Un-localised text**
+
+If you want to display text that isn't localised, set the locale key to an empty string, followed by the static value (where the first parameter would usually go):
 
 ```lua
-myLabel.caption = { '', 'Some static, un-localised text' }
+-- static text?
+myLabel.caption = { '', 'Some un-localised text' }
+
+-- static number?
+myLabel.caption = { '', 9000 }
+
+-- update at any time :)
+myLabel.caption[2] = 9001 --> it's over 9000!
 ```
 
 ### Icon
