@@ -18,12 +18,13 @@ A `tabBar` is a container, similar to a flow, in which one or more [`tab`](tab) 
 
 ### `tab`
 
-> **`tab #id >#idContent 'caption'|@icon =true .style`**  
+> **`tab #id @idContent 'caption'|!icon =true .style`**  
 >  
 > Where:
 > * `#id` (optional) - button id
-> * `>#idContent` (conditional) - `#id` of target _content_
+> * `@import` (conditional) - id of design to import
 >   * ...only required if you're defining a tabbed panel
+>   * ...will be placed in `>#idContainer` defined by `tabBar`
 > * `!icon` takes precedence over `'caption'`:
 >   * `'caption'` (conditional) - button text
 >   * `!icon` (conditional) - button icon
