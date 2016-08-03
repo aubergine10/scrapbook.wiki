@@ -18,7 +18,7 @@ Design '@yourDesignID' [[
 
 For an example of the design ID being used to import designs in to existing components, see the [tabs](tabBar) component documentation.
 
-### Name
+### Component Name
 
 Optional [`.name`](http://lua-api.factorio.com/latest/LuaGuiElement.html#LuaGuiElement.name) of a component.
 
@@ -38,7 +38,7 @@ If not specified, an auto-generated name based on the _FUI_ component type (_not
 
 ### 
 
-### Caption
+### Component Caption
 
 Optional [`.caption`](http://lua-api.factorio.com/latest/LuaGuiElement.html#LuaGuiElement.caption) (localisation key) of a component.
 
@@ -146,7 +146,7 @@ myLabel.caption = { '', 9000 }
 myLabel.caption[2] = 9001 --> it's over 9000!
 ```
 
-### Sprite
+### Component Sprite
 
 Optional [`.sprite`](http://lua-api.factorio.com/latest/LuaGuiElement.html#LuaGuiElement.sprite) of a component.
 
