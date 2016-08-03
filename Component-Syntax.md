@@ -73,7 +73,7 @@ You can set the labels' locale key at any time. Here's the easiest way:
 ```lua
 -- conrol.lua or gui.lua
 
-Update '@demo' '#myUniqueId =gui.tasks-complete'
+Update '@demo' "#myUniqueId 'gui.tasks-complete'"
 -- LocalisedString table is: { 'gui.tasks-complete' }
 ```
 
