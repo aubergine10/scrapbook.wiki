@@ -33,7 +33,7 @@ Design '@demo' [[
 -- LocalisedString table is: { 'gui.some-tasks-complete' }
 ```
 
-At this point, if the label is shown on-screen, the user will see "gui.some-tasks-complete" locale key ...because we've not defined the localisations yet. Let's fix that:
+At this point, if the label is shown on-screen, the player will see "gui.some-tasks-complete" ...because we've not defined the localisations yet. Let's fix that:
 
 ```lua
 -- locale file (eg: yourModFolder/locale/en/en.cfg)
