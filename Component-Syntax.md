@@ -11,7 +11,7 @@ Syntax: `@designId`
 Example:
 
 ```lua
-Design `@yourDesignID` [[
+Design '@yourDesignID' [[
   ... component definitions ...
 ]]
 ```
