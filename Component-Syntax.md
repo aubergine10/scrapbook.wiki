@@ -2,27 +2,37 @@
 
 ## Tokens
 
-### ID
+### Name
 
-ID of a GUI component within a Design.
+Optional [.name](http://lua-api.factorio.com/latest/LuaGuiElement.html#LuaGuiElement.name) of a GUI component.
 
-Syntax: `#id`
+Syntax: `#someUniqueName`
 
-* 0 or 1 per definition
+> Note: On the actual [LuaGuiElement](http://lua-api.factorio.com/latest/LuaGuiElement.html), the `#` will be removed.
+
+Example:
+
+```lua
+Design '@demo' [[
+  button #myUniqueLabel
+]]
+```
+
+If not specified, an auto-generated name based on the _FUI_ component type (_not_ LuaGuiElement type) will be used, something like `#button-67346`.
 
 ### 
 
 ### Caption
 
-Caption (localisation key) of a component.
+Optional [.caption](http://lua-api.factorio.com/latest/LuaGuiElement.html#LuaGuiElement.caption) (localisation key) of a component.
 
 Syntax: `'your.locale-key'`
 
-> Note: Factorio GUI components use a [`LocalisedString` table](http://lua-api.factorio.com/latest/Concepts.html#LocalisedString), rather than a string. To keep FUI markup as simple as possible, the caption token only defines the first element of the table - the locale key. If required, you can directly access the `LocalisedString` table (see below for details) to use the additional features.
+> Note: Factorio GUI components use a [`LocalisedString` table](http://lua-api.factorio.com/latest/Concepts.html#LocalisedString), rather than a string. To keep FUI markup as simple as possible, the caption only defines the first element of the table - the locale key. If required, you can directly access the `LocalisedString` table (see below for details) to use the additional features.
 
 **Basic localised text**
 
-For example, let's set a basic locale key for a label component:
+Let's set a locale key for a label component:
 
 ```lua
 -- control.lua or gui.lua
@@ -33,7 +43,7 @@ Design '@demo' [[
 -- LocalisedString table is: { 'gui.some-tasks-complete' }
 ```
 
-At this point, if the label is shown on-screen, the player will see "gui.some-tasks-complete" ...because we've not defined the localisations yet. Let's fix that:
+At this point, if the label is shown on-screen the player will see "gui.some-tasks-complete" ...because we've not defined the localisations yet! Let's fix that:
 
 ```lua
 -- locale file (eg: yourModFolder/locale/en/en.cfg)
@@ -61,7 +71,7 @@ gui.tasks-complete=Tasks complete!
 
 **Direct access to the `LocalisedString` table**
 
-For more advanced operations, you'll need direct access to the table:
+For more advanced operations, you'll need to directly access the `LocalisationString` table:
 
 ```lua
 -- control.lua or gui.lua
@@ -69,7 +79,7 @@ For more advanced operations, you'll need direct access to the table:
 -- get reference to your label object
 local myLabel = Update '@demo' ['#myUniqueID']
 
--- the current caption is:
+-- the current LocalisedString is:
 myLabel.caption --> { 'gui.tasks-complete' }
 ```
 
@@ -97,11 +107,11 @@ caption[1] = 'gui.some-tasks-complete' -- locale key
 caption[2] = 3 --> parameter __1__
 caption[3] = 5 --> parameter __2__
 
--- LocalisedString table is: { 'gui.tasks-complete', 3, 5 }
--- your label will display: '3 of 5 tasks completed'
+-- LocalisedString table is: { 'gui.some-tasks-complete', 3, 5 }
+-- So the label caption will show as: '3 of 5 tasks completed'
 ```
 
-You can update the parameters whenever necessary and the label will update accordingly.
+You can update the parameters whenever necessary and the label caption will update accordingly.
 
 **Un-localised text**
 
