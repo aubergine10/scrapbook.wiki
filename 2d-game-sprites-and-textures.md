@@ -1,5 +1,6 @@
 ## sprites, textures, etc
 
+* http://www.spriters-resource.com/
 * http://spiralgraphics.biz/packs/
 * http://www.reinerstilesets.de/2d-grafiken/2d-buildings/
 * http://www.lostgarden.com/search/label/free%20game%20graphics
